@@ -1,0 +1,20 @@
+UTS01: 84 stories, target qa, brain raw, seed 2, 36 target configs, device cuda:5
+ fold 0 total 158s; timing {"load": 24, "brain": 23, "features": 16, "ridge": 70}
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 272, in <module>
+    main()
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 128, in main
+    Yi = T(Yi_all[:, v0:v0 + 16384], dev); Yv = T(Yv_all[:, v0:v0 + 16384], dev)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 42, in T
+    return torch.as_tensor(x, dtype=torch.float64, device=dev)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.22 GiB. GPU 5 has a total capacity of 79.18 GiB of which 1.14 GiB is free. Process 3628489 has 67.97 GiB memory in use. Including non-PyTorch memory, this process has 10.05 GiB memory in use. Of the allocated memory 4.25 GiB is allocated by PyTorch, and 5.04 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+UTS01: 84 stories, target qa, brain raw, seed 2, 36 target configs, device cuda:5
+ fold 0: loaded brain cache UTS01_nf5_f0_vox10000_npc1024_seed2.npz
+ fold 0 total 298s; timing {"load": 5, "brain": 92, "features": 13, "ridge": 126}
+ fold 1 total 153s; timing {"load": 5, "brain": 106, "features": 27, "ridge": 249}
+ fold 2 total 154s; timing {"load": 5, "brain": 122, "features": 39, "ridge": 373}
+ fold 3 total 154s; timing {"load": 5, "brain": 137, "features": 52, "ridge": 497}
+ fold 4 total 150s; timing {"load": 5, "brain": 151, "features": 66, "ridge": 618}
+done 916 {"load": 5, "brain": 151, "features": 66, "ridge": 618}

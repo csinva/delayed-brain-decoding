@@ -1,0 +1,14 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:  67%|██████▋   | 289/434 [00:00<00:00, 2864.37it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 3846.07it/s]
+afatherscover: 317 chunks, 23143 tok/s, 143 TFLOP/s
+bluehope: 414 chunks, 23944 tok/s, 148 TFLOP/s
+exorcism: 472 chunks, 24490 tok/s, 152 TFLOP/s
+goldiethegoldfish: 322 chunks, 24631 tok/s, 153 TFLOP/s
+itsabox: 360 chunks, 24689 tok/s, 153 TFLOP/s
+listo: 365 chunks, 24817 tok/s, 154 TFLOP/s
+odetostepfather: 409 chunks, 24911 tok/s, 154 TFLOP/s
+souls: 360 chunks, 24932 tok/s, 155 TFLOP/s
+theclosetthatateeverything: 319 chunks, 24976 tok/s, 155 TFLOP/s
+threemonths: 358 chunks, 25011 tok/s, 155 TFLOP/s
+wheretheressmoke: 296 chunks, 25064 tok/s, 155 TFLOP/s
+done 431 tokens 10810600

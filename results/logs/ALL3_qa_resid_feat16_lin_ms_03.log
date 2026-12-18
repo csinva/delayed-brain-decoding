@@ -1,0 +1,30 @@
+ALL3: 81 stories, target qa, brain resid, seed 0, 12 target configs, device cuda:4
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'firetestforlove', 'forgettingfear', 'itsabox', 'jugglingandjesus', 'legacy', 'life', 'lifeanddeathontheoregontrail', 'listo', 'souls', 'sweetaspie', 'thepostmanalwayscalls', 'undertheinfluence', 'waitingtogo']
+ fold 0: loaded brain cache UTS01_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 0: residual encoding alpha=100, val R2 of evoked part 0.034
+ fold 0: residual encoding alpha=100, val R2 of evoked part 0.057
+ fold 0 total 685s; timing {"load": 70, "brain": 510, "features": 16, "ridge": 90}
+ fold 1: loaded brain cache UTS01_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 1: loaded brain cache UTS02_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 1: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin_multi_resid.npz
+[W1217 19:11:18.363084438 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 2752512, total: 85017493504).
+[W1217 19:11:20.574719209 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9043968, total: 85017493504).
+[W1217 19:11:21.820431522 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9043968, total: 85017493504).
+[W1217 19:11:22.032997315 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9043968, total: 85017493504).
+[W1217 19:11:23.931557750 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9109504, total: 85017493504).
+[W1217 19:11:24.811700428 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9109504, total: 85017493504).
+[W1217 19:11:25.966977641 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9109504, total: 85017493504).
+ fold 1 total 479s; timing {"load": 70, "brain": 818, "features": 27, "ridge": 172}
+ fold 2: loaded brain cache UTS01_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 2: loaded brain cache UTS02_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 2: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 2 total 175s; timing {"load": 70, "brain": 877, "features": 38, "ridge": 275}
+ fold 3: loaded brain cache UTS01_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 3: loaded brain cache UTS02_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 3: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 3 total 215s; timing {"load": 70, "brain": 921, "features": 47, "ridge": 361}
+ fold 4: loaded brain cache UTS01_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 4: loaded brain cache UTS02_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 4: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 4 total 479s; timing {"load": 70, "brain": 1277, "features": 62, "ridge": 393}
+done 2105 {"load": 70, "brain": 1277, "features": 62, "ridge": 393}

@@ -1,0 +1,12 @@
+UTS01: 84 stories, target qa, brain resid, seed 0, 36 target configs, device cuda:2
+ fold 0: residual encoding alpha=100, val R2 of evoked part 0.017
+ fold 0 total 162s; timing {"load": 24, "brain": 39, "features": 13, "ridge": 55}
+ fold 1: residual encoding alpha=316, val R2 of evoked part 0.016
+ fold 1 total 253s; timing {"load": 24, "brain": 94, "features": 26, "ridge": 179}
+ fold 2: residual encoding alpha=316, val R2 of evoked part 0.014
+ fold 2 total 167s; timing {"load": 24, "brain": 122, "features": 38, "ridge": 304}
+ fold 3: residual encoding alpha=100, val R2 of evoked part 0.016
+ fold 3 total 166s; timing {"load": 24, "brain": 150, "features": 50, "ridge": 428}
+ fold 4: residual encoding alpha=316, val R2 of evoked part 0.015
+ fold 4 total 137s; timing {"load": 24, "brain": 174, "features": 63, "ridge": 526}
+done 909 {"load": 24, "brain": 174, "features": 63, "ridge": 526}

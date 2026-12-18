@@ -1,0 +1,21 @@
+UTS01: 84 stories, target emb, brain resid, seed 0, 36 target configs, device cuda:3
+ fold 0: residual encoding alpha=100, val R2 of evoked part 0.017
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 272, in <module>
+    main()
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 235, in main
+    Lm, V = torch.linalg.eigh(gram(cfg, 'itr')); Lm = Lm.clamp(min=0)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 858.00 MiB. GPU 3 has a total capacity of 79.18 GiB of which 622.31 MiB is free. Process 3628485 has 67.97 GiB memory in use. Including non-PyTorch memory, this process has 10.59 GiB memory in use. Of the allocated memory 8.03 GiB is allocated by PyTorch, and 1.80 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+UTS01: 84 stories, target emb, brain resid, seed 0, 36 target configs, device cuda:3
+ fold 0: loaded brain cache UTS01_nf5_f0_vox10000_npc1024_resid.npz
+ fold 0 total 330s; timing {"load": 5, "brain": 110, "features": 16, "ridge": 151}
+ fold 1: loaded brain cache UTS01_nf5_f1_vox10000_npc1024_resid.npz
+ fold 1 total 183s; timing {"load": 5, "brain": 120, "features": 34, "ridge": 303}
+ fold 2: loaded brain cache UTS01_nf5_f2_vox10000_npc1024_resid.npz
+ fold 2 total 179s; timing {"load": 5, "brain": 126, "features": 48, "ridge": 459}
+ fold 3: loaded brain cache UTS01_nf5_f3_vox10000_npc1024_resid.npz
+ fold 3 total 175s; timing {"load": 5, "brain": 133, "features": 62, "ridge": 609}
+ fold 4: loaded brain cache UTS01_nf5_f4_vox10000_npc1024_resid.npz
+ fold 4 total 171s; timing {"load": 5, "brain": 140, "features": 75, "ridge": 758}
+done 1044 {"load": 5, "brain": 140, "features": 75, "ridge": 758}

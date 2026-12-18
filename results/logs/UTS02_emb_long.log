@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 272, in <module>
+    main()
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 82, in main
+    Yb = load_brain(args.subj, stories)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 34, in load_brain
+    np.save(f_npy + '.tmp.npy', np.concatenate(ys)); os.replace(f_npy + '.tmp.npy', f_npy)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/data/chandan.singh/misc/delayed-brain-decoding/data/cache/UTS02_resp.npy.tmp.npy' -> '/data/chandan.singh/misc/delayed-brain-decoding/data/cache/UTS02_resp.npy'
+UTS02: 84 stories, target emb, brain raw, seed 0, 36 target configs, device cuda:7
+ fold 0: loaded brain cache UTS02_nf5_f0_vox10000_npc1024.npz
+ fold 0 total 321s; timing {"load": 6, "brain": 92, "features": 18, "ridge": 150}
+ fold 1: loaded brain cache UTS02_nf5_f1_vox10000_npc1024.npz
+ fold 1 total 168s; timing {"load": 6, "brain": 95, "features": 33, "ridge": 298}
+ fold 2: loaded brain cache UTS02_nf5_f2_vox10000_npc1024.npz
+ fold 2 total 170s; timing {"load": 6, "brain": 97, "features": 47, "ridge": 450}
+ fold 3: loaded brain cache UTS02_nf5_f3_vox10000_npc1024.npz
+ fold 3 total 167s; timing {"load": 6, "brain": 99, "features": 61, "ridge": 598}
+ fold 4: loaded brain cache UTS02_nf5_f4_vox10000_npc1024.npz
+ fold 4 total 162s; timing {"load": 6, "brain": 102, "features": 73, "ridge": 742}
+done 997 {"load": 6, "brain": 102, "features": 73, "ridge": 742}

@@ -1,0 +1,14 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 4377.34it/s]
+againstthewind: 175 chunks, 22436 tok/s, 139 TFLOP/s
+breakingupintheageofgoogle: 526 chunks, 24404 tok/s, 151 TFLOP/s
+eyespy: 384 chunks, 24757 tok/s, 153 TFLOP/s
+golfclubbing: 206 chunks, 24866 tok/s, 154 TFLOP/s
+jugglingandjesus: 198 chunks, 24836 tok/s, 154 TFLOP/s
+mayorofthefreaks: 480 chunks, 25038 tok/s, 155 TFLOP/s
+onlyonewaytofindout: 387 chunks, 25046 tok/s, 155 TFLOP/s
+stagefright: 298 chunks, 25134 tok/s, 156 TFLOP/s
+thecurse: 412 chunks, 25136 tok/s, 156 TFLOP/s
+thumbsup: 419 chunks, 25267 tok/s, 157 TFLOP/s
+wildwomenanddancingqueens: 194 chunks, 25287 tok/s, 157 TFLOP/s
+done 405 tokens 10251235

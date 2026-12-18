@@ -1,0 +1,5 @@
+data
+.venv
+.hf
+third_party/
+__pycache__/

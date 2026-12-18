@@ -1,0 +1,27 @@
+UTS03: 84 stories, target qa, brain raw, seed 2, 36 target configs, device cuda:1
+ fold 0 total 156s; timing {"load": 6, "brain": 18, "features": 13, "ridge": 123}
+ fold 1 total 155s; timing {"load": 6, "brain": 34, "features": 26, "ridge": 248}
+ fold 2 total 152s; timing {"load": 6, "brain": 50, "features": 38, "ridge": 370}
+ fold 3 total 130s; timing {"load": 6, "brain": 66, "features": 50, "ridge": 470}
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 272, in <module>
+    if __name__ == '__main__':
+        ^^^^^^
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 128, in main
+    Yi = T(Yi_all[:, v0:v0 + 4096], dev); Yv = T(Yv_all[:, v0:v0 + 4096], dev)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 42, in T
+    return torch.as_tensor(x, dtype=torch.float64, device=dev)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.18 GiB. GPU 1 has a total capacity of 79.18 GiB of which 1.60 GiB is free. Process 3628486 has 67.97 GiB memory in use. Including non-PyTorch memory, this process has 9.60 GiB memory in use. Of the allocated memory 4.28 GiB is allocated by PyTorch, and 4.56 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+UTS03: 84 stories, target qa, brain raw, seed 2, 36 target configs, device cuda:1
+ fold 0: loaded brain cache UTS03_nf5_f0_vox10000_npc1024_seed2.npz
+ fold 0 total 109s; timing {"load": 5, "brain": 2, "features": 14, "ridge": 91}
+ fold 1: loaded brain cache UTS03_nf5_f1_vox10000_npc1024_seed2.npz
+ fold 1 total 141s; timing {"load": 5, "brain": 5, "features": 26, "ridge": 215}
+ fold 2: loaded brain cache UTS03_nf5_f2_vox10000_npc1024_seed2.npz
+ fold 2 total 72s; timing {"load": 5, "brain": 8, "features": 38, "ridge": 271}
+ fold 3: loaded brain cache UTS03_nf5_f3_vox10000_npc1024_seed2.npz
+ fold 3 total 139s; timing {"load": 5, "brain": 10, "features": 50, "ridge": 394}
+ fold 4 total 81s; timing {"load": 5, "brain": 27, "features": 62, "ridge": 444}
+done 548 {"load": 5, "brain": 27, "features": 62, "ridge": 444}

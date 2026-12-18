@@ -1,0 +1,21 @@
+UTS03: 84 stories, target emb, brain raw, seed 0, 36 target configs, device cuda:5
+ fold 0: loaded brain cache UTS03_nf5_f0_vox10000_npc1024.npz
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 272, in <module>
+    main()
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 235, in main
+    Lm, V = torch.linalg.eigh(gram(cfg, 'itr')); Lm = Lm.clamp(min=0)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.25 GiB. GPU 5 has a total capacity of 79.18 GiB of which 1.02 GiB is free. Process 3628489 has 67.97 GiB memory in use. Including non-PyTorch memory, this process has 10.18 GiB memory in use. Of the allocated memory 8.24 GiB is allocated by PyTorch, and 1.18 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+UTS03: 84 stories, target emb, brain raw, seed 0, 36 target configs, device cuda:5
+ fold 0: loaded brain cache UTS03_nf5_f0_vox10000_npc1024.npz
+ fold 0 total 172s; timing {"load": 6, "brain": 2, "features": 14, "ridge": 152}
+ fold 1: loaded brain cache UTS03_nf5_f1_vox10000_npc1024.npz
+ fold 1 total 169s; timing {"load": 6, "brain": 4, "features": 28, "ridge": 303}
+ fold 2: loaded brain cache UTS03_nf5_f2_vox10000_npc1024.npz
+ fold 2 total 172s; timing {"load": 6, "brain": 6, "features": 42, "ridge": 455}
+ fold 3: loaded brain cache UTS03_nf5_f3_vox10000_npc1024.npz
+ fold 3 total 169s; timing {"load": 6, "brain": 9, "features": 55, "ridge": 606}
+ fold 4: loaded brain cache UTS03_nf5_f4_vox10000_npc1024.npz
+ fold 4 total 164s; timing {"load": 6, "brain": 11, "features": 68, "ridge": 753}
+done 854 {"load": 6, "brain": 11, "features": 68, "ridge": 753}

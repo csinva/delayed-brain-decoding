@@ -1,0 +1,13 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 4470.31it/s]
+alternateithicatom: 348 chunks, 24188 tok/s, 150 TFLOP/s
+buck: 337 chunks, 24430 tok/s, 151 TFLOP/s
+firetestforlove: 323 chunks, 24850 tok/s, 154 TFLOP/s
+gpsformylostidentity: 331 chunks, 24958 tok/s, 155 TFLOP/s
+kiksuya: 337 chunks, 25029 tok/s, 155 TFLOP/s
+metsmagic: 233 chunks, 25117 tok/s, 156 TFLOP/s
+penpal: 260 chunks, 25182 tok/s, 156 TFLOP/s
+stumblinginthedark: 494 chunks, 25259 tok/s, 157 TFLOP/s
+thefreedomridersandme: 339 chunks, 25277 tok/s, 157 TFLOP/s
+tildeath: 328 chunks, 25351 tok/s, 157 TFLOP/s
+done 359 tokens 9100090

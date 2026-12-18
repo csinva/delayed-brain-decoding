@@ -1,0 +1,174 @@
+UTS01: 81 stories, V=81126, load 25s, device cuda:0
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'firetestforlove', 'forgettingfear', 'itsabox', 'jugglingandjesus', 'legacy', 'life', 'lifeanddeathontheoregontrail', 'listo', 'souls', 'sweetaspie', 'thepostmanalwayscalls', 'undertheinfluence', 'waitingtogo']
+ fold 0: voxel sel alpha=1000 mean r=0.034, top10000 r>=0.098 (6s)
+ fold 0: brain features ready 76s
+  text2: 0.6s  val r2: 0:1.000 1:0.403 2:0.147 3:0.040 4:0.028 5:0.023 6:0.019 8:0.014 10:0.011 12:0.009 15:0.007 20:0.006 25:0.004 30:0.004 40:0.003 50:0.003 60:0.003
+  text4: 0.6s  val r2: 0:1.000 1:0.466 2:0.468 3:1.000 4:0.466 5:0.467 6:1.000 8:0.122 10:0.028 12:0.021 15:0.015 20:0.010 25:0.008 30:0.006 40:0.006 50:0.005 60:0.004
+  text8: 0.9s  val r2: 0:1.000 1:0.400 2:0.402 3:1.000 4:0.400 5:0.402 6:1.000 8:0.402 10:0.401 12:1.000 15:1.000 20:0.090 25:0.018 30:0.013 40:0.009 50:0.007 60:0.007
+  brain: 2.0s  val r2: 0:0.018 1:0.011 2:0.005 3:0.001 4:0.000 5:0.000 6:0.000 8:0.000 10:0.000 12:0.000 15:0.000 20:0.000 25:0.000 30:0.000 40:-0.000 50:-0.000 60:0.000
+[W1217 17:10:27.531420056 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 1114112, total: 85017493504).
+[W1217 17:10:27.051789284 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3211264, total: 85017493504).
+[W1217 17:10:28.559012243 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3211264, total: 85017493504).
+[W1217 17:10:28.073391451 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3211264, total: 85017493504).
+[W1217 17:10:29.581755687 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3211264, total: 85017493504).
+[W1217 17:10:29.281024300 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3211264, total: 85017493504).
+[W1217 17:10:31.281501210 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 1114112, total: 85017493504).
+[W1217 17:10:33.436266430 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 1114112, total: 85017493504).
+  brain+text2: 7.7s  val r2: 0:1.000 1:0.403 2:0.148 3:0.041 4:0.028 5:0.022 6:0.019 8:0.015 10:0.012 12:0.009 15:0.007 20:0.006 25:0.004 30:0.005 40:0.004 50:0.004 60:0.003
+[W1217 17:10:34.845708877 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 1114112, total: 85017493504).
+[W1217 17:10:34.090066494 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3211264, total: 85017493504).
+[W1217 17:10:34.137948332 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 3211264, total: 85017493504).
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 393, in <module>
+    main()
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 353, in main
+    Lm, V = torch.linalg.eigh(gram(cfg, 'itr')); Lm = Lm.clamp(min=0)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 654.00 MiB. GPU 0 has a total capacity of 79.18 GiB of which 563.06 MiB is free. Process 817889 has 67.69 GiB memory in use. Process 1777406 has 3.91 GiB memory in use. Process 1778554 has 1.66 GiB memory in use. Including non-PyTorch memory, this process has 5.34 GiB memory in use. Of the allocated memory 4.33 GiB is allocated by PyTorch, and 249.40 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.
+UTS01: 81 stories, V=81126, load 10s, device cuda:0
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'firetestforlove', 'forgettingfear', 'itsabox', 'jugglingandjesus', 'legacy', 'life', 'lifeanddeathontheoregontrail', 'listo', 'souls', 'sweetaspie', 'thepostmanalwayscalls', 'undertheinfluence', 'waitingtogo']
+ fold 0: loaded voxel-sel/PCA cache
+ fold 0: brain features ready 62s
+[W1217 17:13:40.856842380 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 7405568, total: 85017493504).
+[W1217 17:13:40.858429082 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 7405568, total: 85017493504).
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 393, in <module>
+    main()
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 315, in main
+    Yc = {'itr': Yitr - mu_itr, 'train': Ytr_t - mu_tr}
+                                         ~~~~~~^~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 478.00 MiB. GPU 0 has a total capacity of 79.18 GiB of which 287.06 MiB is free. Process 817889 has 67.69 GiB memory in use. Process 1777406 has 3.91 GiB memory in use. Process 1778554 has 5.11 GiB memory in use. Including non-PyTorch memory, this process has 2.16 GiB memory in use. Of the allocated memory 1.56 GiB is allocated by PyTorch, and 5.90 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.
+UTS01: 81 stories, V=81126, load 12s, device cuda:0
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'firetestforlove', 'forgettingfear', 'itsabox', 'jugglingandjesus', 'legacy', 'life', 'lifeanddeathontheoregontrail', 'listo', 'souls', 'sweetaspie', 'thepostmanalwayscalls', 'undertheinfluence', 'waitingtogo']
+ fold 0: loaded voxel-sel/PCA cache
+ fold 0: brain features ready 79s
+  text2: 1.3s  val r2: 0:1.000 1:0.403 2:0.147 3:0.040 4:0.028 5:0.023 6:0.019 8:0.014 10:0.011 12:0.009 15:0.007 20:0.006 25:0.004 30:0.004 40:0.003 50:0.003 60:0.003
+  text4: 1.0s  val r2: 0:1.000 1:0.466 2:0.468 3:1.000 4:0.466 5:0.467 6:1.000 8:0.122 10:0.028 12:0.021 15:0.015 20:0.010 25:0.008 30:0.006 40:0.006 50:0.005 60:0.004
+  text8: 1.0s  val r2: 0:1.000 1:0.400 2:0.402 3:1.000 4:0.400 5:0.402 6:1.000 8:0.402 10:0.401 12:1.000 15:1.000 20:0.090 25:0.018 30:0.013 40:0.009 50:0.007 60:0.007
+  brain: 2.6s  val r2: 0:0.018 1:0.011 2:0.005 3:0.001 4:0.000 5:0.000 6:0.000 8:0.000 10:0.000 12:0.000 15:0.000 20:0.000 25:0.000 30:0.000 40:-0.000 50:-0.000 60:0.000
+  brain+text2: 5.2s  val r2: 0:1.000 1:0.403 2:0.148 3:0.041 4:0.028 5:0.022 6:0.019 8:0.015 10:0.012 12:0.009 15:0.007 20:0.006 25:0.004 30:0.005 40:0.004 50:0.004 60:0.003
+  brainshift+text2: 4.0s  val r2: 0:1.000 1:0.402 2:0.147 3:0.040 4:0.028 5:0.022 6:0.019 8:0.014 10:0.011 12:0.009 15:0.007 20:0.006 25:0.004 30:0.005 40:0.004 50:0.004 60:0.003
+  brain+text4: 5.0s  val r2: 0:1.000 1:0.466 2:0.468 3:1.000 4:0.466 5:0.467 6:1.000 8:0.122 10:0.029 12:0.021 15:0.015 20:0.010 25:0.008 30:0.006 40:0.006 50:0.005 60:0.004
+  brainshift+text4: 7.8s  val r2: 0:1.000 1:0.465 2:0.467 3:1.000 4:0.465 5:0.467 6:1.000 8:0.122 10:0.029 12:0.021 15:0.015 20:0.010 25:0.008 30:0.006 40:0.006 50:0.005 60:0.004
+  brain+text8: 7.5s  val r2: 0:1.000 1:0.401 2:0.403 3:1.000 4:0.401 5:0.403 6:1.000 8:0.403 10:0.402 12:1.000 15:1.000 20:0.093 25:0.018 30:0.013 40:0.008 50:0.007 60:0.007
+  brainshift+text8: 5.6s  val r2: 0:1.000 1:0.400 2:0.402 3:1.000 4:0.401 5:0.403 6:1.000 8:0.403 10:0.402 12:1.000 15:1.000 20:0.093 25:0.018 30:0.013 40:0.008 50:0.007 60:0.007
+ fold 0 total 214s; cumulative timing {"load": 12, "voxsel+pca": 79, "features": 34, "ridge": 41}
+ fold 1: loaded voxel-sel/PCA cache
+ fold 1: brain features ready 59s
+  text2: 0.7s  val r2: 0:1.000 1:0.391 2:0.140 3:0.038 4:0.028 5:0.022 6:0.019 8:0.014 10:0.012 12:0.010 15:0.007 20:0.005 25:0.004 30:0.003 40:0.004 50:0.003 60:0.003
+  text4: 1.0s  val r2: 0:1.000 1:0.451 2:0.452 3:1.000 4:0.452 5:0.453 6:1.000 8:0.117 10:0.028 12:0.020 15:0.015 20:0.009 25:0.007 30:0.006 40:0.006 50:0.005 60:0.004
+  text8: 1.1s  val r2: 0:1.000 1:0.387 2:0.388 3:1.000 4:0.388 5:0.390 6:1.000 8:0.390 10:0.389 12:1.000 15:1.000 20:0.087 25:0.017 30:0.012 40:0.008 50:0.007 60:0.006
+  brain: 2.4s  val r2: 0:0.024 1:0.016 2:0.007 3:0.003 4:0.001 5:0.001 6:0.000 8:0.000 10:0.000 12:0.000 15:0.000 20:0.000 25:0.000 30:0.000 40:0.000 50:0.000 60:-0.000
+  brain+text2: 7.9s  val r2: 0:1.000 1:0.392 2:0.142 3:0.040 4:0.028 5:0.022 6:0.019 8:0.015 10:0.012 12:0.010 15:0.007 20:0.006 25:0.004 30:0.003 40:0.004 50:0.003 60:0.002
+  brainshift+text2: 7.3s  val r2: 0:1.000 1:0.391 2:0.140 3:0.039 4:0.027 5:0.022 6:0.019 8:0.015 10:0.012 12:0.009 15:0.007 20:0.006 25:0.004 30:0.004 40:0.004 50:0.003 60:0.002
+  brain+text4: 7.6s  val r2: 0:1.000 1:0.452 2:0.452 3:1.000 4:0.452 5:0.453 6:1.000 8:0.118 10:0.029 12:0.021 15:0.015 20:0.010 25:0.007 30:0.006 40:0.006 50:0.005 60:0.004
+  brainshift+text4: 7.8s  val r2: 0:1.000 1:0.451 2:0.452 3:1.000 4:0.452 5:0.453 6:1.000 8:0.118 10:0.028 12:0.021 15:0.015 20:0.009 25:0.007 30:0.006 40:0.006 50:0.005 60:0.004
+  brain+text8: 9.0s  val r2: 0:1.000 1:0.387 2:0.389 3:1.000 4:0.389 5:0.391 6:1.000 8:0.390 10:0.389 12:1.000 15:1.000 20:0.089 25:0.018 30:0.012 40:0.008 50:0.007 60:0.006
+  brainshift+text8: 8.9s  val r2: 0:1.000 1:0.387 2:0.388 3:1.000 4:0.388 5:0.391 6:1.000 8:0.390 10:0.389 12:1.000 15:1.000 20:0.089 25:0.018 30:0.012 40:0.008 50:0.007 60:0.006
+ fold 1 total 188s; cumulative timing {"load": 12, "voxsel+pca": 138, "features": 52, "ridge": 95}
+ fold 2: loaded voxel-sel/PCA cache
+ fold 2: brain features ready 67s
+[W1217 17:23:58.391714351 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 1114112, total: 85017493504).
+[W1217 17:23:58.399874353 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 1114112, total: 85017493504).
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 393, in <module>
+    main()
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 315, in main
+    Yc = {'itr': Yitr - mu_itr, 'train': Ytr_t - mu_tr}
+                                         ~~~~~~^~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 488.00 MiB. GPU 0 has a total capacity of 79.18 GiB of which 381.06 MiB is free. Process 817889 has 67.69 GiB memory in use. Process 1778554 has 3.52 GiB memory in use. Including non-PyTorch memory, this process has 3.46 GiB memory in use. Process 1795581 has 4.10 GiB memory in use. Of the allocated memory 2.54 GiB is allocated by PyTorch, and 159.09 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.
+UTS01: 81 stories, V=81126, load 8s, device cuda:0
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'firetestforlove', 'forgettingfear', 'itsabox', 'jugglingandjesus', 'legacy', 'life', 'lifeanddeathontheoregontrail', 'listo', 'souls', 'sweetaspie', 'thepostmanalwayscalls', 'undertheinfluence', 'waitingtogo']
+ fold 0: loaded voxel-sel/PCA cache
+ fold 0: brain features ready 68s
+  text2: 0.8s  val r2: 0:1.000 1:0.403 2:0.147 3:0.040 4:0.028 5:0.023 6:0.019 8:0.014 10:0.011 12:0.009 15:0.007 20:0.006 25:0.004 30:0.004 40:0.003 50:0.003 60:0.003
+  text4: 0.6s  val r2: 0:1.000 1:0.466 2:0.468 3:1.000 4:0.466 5:0.467 6:1.000 8:0.122 10:0.028 12:0.021 15:0.015 20:0.010 25:0.008 30:0.006 40:0.006 50:0.005 60:0.004
+  text8: 1.0s  val r2: 0:1.000 1:0.400 2:0.402 3:1.000 4:0.400 5:0.402 6:1.000 8:0.402 10:0.401 12:1.000 15:1.000 20:0.090 25:0.018 30:0.013 40:0.009 50:0.007 60:0.007
+  brain: 1.7s  val r2: 0:0.018 1:0.011 2:0.005 3:0.001 4:0.000 5:0.000 6:0.000 8:0.000 10:0.000 12:0.000 15:0.000 20:0.000 25:0.000 30:0.000 40:-0.000 50:-0.000 60:0.000
+  brain+text2: 6.9s  val r2: 0:1.000 1:0.403 2:0.148 3:0.041 4:0.028 5:0.022 6:0.019 8:0.015 10:0.012 12:0.009 15:0.007 20:0.006 25:0.004 30:0.005 40:0.004 50:0.004 60:0.003
+  brainshift+text2: 6.8s  val r2: 0:1.000 1:0.402 2:0.147 3:0.040 4:0.028 5:0.022 6:0.019 8:0.014 10:0.011 12:0.009 15:0.007 20:0.006 25:0.004 30:0.005 40:0.004 50:0.004 60:0.003
+  brain+text4: 7.6s  val r2: 0:1.000 1:0.466 2:0.468 3:1.000 4:0.466 5:0.467 6:1.000 8:0.122 10:0.029 12:0.021 15:0.015 20:0.010 25:0.008 30:0.006 40:0.006 50:0.005 60:0.004
+  brainshift+text4: 6.9s  val r2: 0:1.000 1:0.465 2:0.467 3:1.000 4:0.465 5:0.467 6:1.000 8:0.122 10:0.029 12:0.021 15:0.015 20:0.010 25:0.008 30:0.006 40:0.006 50:0.005 60:0.004
+[W1217 17:27:45.822264395 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 13238272, total: 85017493504).
+[W1217 17:27:46.611233119 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15335424, total: 85017493504).
+[W1217 17:27:47.529640208 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15335424, total: 85017493504).
+[W1217 17:27:48.429234262 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15335424, total: 85017493504).
+[W1217 17:27:48.377476355 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15335424, total: 85017493504).
+[W1217 17:27:49.333556183 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15335424, total: 85017493504).
+[W1217 17:27:51.673718893 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15335424, total: 85017493504).
+[W1217 17:27:51.710292018 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 15335424, total: 85017493504).
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 393, in <module>
+    main()
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/01_delay_decode.py", line 365, in main
+    Lm, V = torch.linalg.eigh(gram(cfg, 'train')); Lm = Lm.clamp(min=0)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.13 GiB. GPU 0 has a total capacity of 79.18 GiB of which 1.11 GiB is free. Process 817889 has 67.69 GiB memory in use. Process 1795581 has 4.10 GiB memory in use. Including non-PyTorch memory, this process has 6.25 GiB memory in use. Of the allocated memory 5.23 GiB is allocated by PyTorch, and 265.88 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.
+UTS01: 81 stories, V=81126, load 5s, device cuda:2
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'firetestforlove', 'forgettingfear', 'itsabox', 'jugglingandjesus', 'legacy', 'life', 'lifeanddeathontheoregontrail', 'listo', 'souls', 'sweetaspie', 'thepostmanalwayscalls', 'undertheinfluence', 'waitingtogo']
+ fold 0: loaded voxel-sel/PCA cache
+ fold 0: brain features ready 31s
+  text2: 0.5s  val r2: 0:1.000 1:0.403 2:0.147 3:0.040 4:0.028 5:0.023 6:0.019 8:0.014 10:0.011 12:0.009 15:0.007 20:0.006 25:0.004 30:0.004 40:0.003 50:0.003 60:0.003
+  text4: 0.4s  val r2: 0:1.000 1:0.466 2:0.468 3:1.000 4:0.466 5:0.467 6:1.000 8:0.122 10:0.028 12:0.021 15:0.015 20:0.010 25:0.008 30:0.006 40:0.006 50:0.005 60:0.004
+  text8: 0.4s  val r2: 0:1.000 1:0.400 2:0.402 3:1.000 4:0.400 5:0.402 6:1.000 8:0.402 10:0.401 12:1.000 15:1.000 20:0.090 25:0.018 30:0.013 40:0.009 50:0.007 60:0.007
+  brain: 0.8s  val r2: 0:0.018 1:0.011 2:0.005 3:0.001 4:0.000 5:0.000 6:0.000 8:0.000 10:0.000 12:0.000 15:0.000 20:0.000 25:0.000 30:0.000 40:-0.000 50:-0.000 60:0.000
+  brain+text2: 4.0s  val r2: 0:1.000 1:0.403 2:0.148 3:0.041 4:0.028 5:0.022 6:0.019 8:0.015 10:0.012 12:0.009 15:0.007 20:0.006 25:0.004 30:0.005 40:0.004 50:0.004 60:0.003
+  brainshift+text2: 4.9s  val r2: 0:1.000 1:0.402 2:0.147 3:0.040 4:0.028 5:0.022 6:0.019 8:0.014 10:0.011 12:0.009 15:0.007 20:0.006 25:0.004 30:0.005 40:0.004 50:0.004 60:0.003
+  brain+text4: 5.7s  val r2: 0:1.000 1:0.466 2:0.468 3:1.000 4:0.466 5:0.467 6:1.000 8:0.122 10:0.029 12:0.021 15:0.015 20:0.010 25:0.008 30:0.006 40:0.006 50:0.005 60:0.004
+  brainshift+text4: 5.7s  val r2: 0:1.000 1:0.465 2:0.467 3:1.000 4:0.465 5:0.467 6:1.000 8:0.122 10:0.029 12:0.021 15:0.015 20:0.010 25:0.008 30:0.006 40:0.006 50:0.005 60:0.004
+  brain+text8: 7.2s  val r2: 0:1.000 1:0.401 2:0.403 3:1.000 4:0.401 5:0.403 6:1.000 8:0.403 10:0.402 12:1.000 15:1.000 20:0.093 25:0.018 30:0.013 40:0.008 50:0.007 60:0.007
+  brainshift+text8: 8.1s  val r2: 0:1.000 1:0.400 2:0.402 3:1.000 4:0.401 5:0.403 6:1.000 8:0.403 10:0.402 12:1.000 15:1.000 20:0.093 25:0.018 30:0.013 40:0.008 50:0.007 60:0.007
+ fold 0 total 81s; cumulative timing {"load": 5, "voxsel+pca": 31, "features": 11, "ridge": 38}
+ fold 1: loaded voxel-sel/PCA cache
+ fold 1: brain features ready 1s
+  text2: 0.1s  val r2: 0:1.000 1:0.391 2:0.140 3:0.038 4:0.028 5:0.022 6:0.019 8:0.014 10:0.012 12:0.010 15:0.007 20:0.005 25:0.004 30:0.003 40:0.004 50:0.003 60:0.003
+  text4: 0.2s  val r2: 0:1.000 1:0.451 2:0.452 3:1.000 4:0.452 5:0.453 6:1.000 8:0.117 10:0.028 12:0.020 15:0.015 20:0.009 25:0.007 30:0.006 40:0.006 50:0.005 60:0.004
+  text8: 0.4s  val r2: 0:1.000 1:0.387 2:0.388 3:1.000 4:0.388 5:0.390 6:1.000 8:0.390 10:0.389 12:1.000 15:1.000 20:0.087 25:0.017 30:0.012 40:0.008 50:0.007 60:0.006
+  brain: 1.0s  val r2: 0:0.024 1:0.016 2:0.007 3:0.003 4:0.001 5:0.001 6:0.000 8:0.000 10:0.000 12:0.000 15:0.000 20:0.000 25:0.000 30:0.000 40:0.000 50:0.000 60:-0.000
+  brain+text2: 5.2s  val r2: 0:1.000 1:0.392 2:0.142 3:0.040 4:0.028 5:0.022 6:0.019 8:0.015 10:0.012 12:0.010 15:0.007 20:0.006 25:0.004 30:0.003 40:0.004 50:0.003 60:0.002
+  brainshift+text2: 5.0s  val r2: 0:1.000 1:0.391 2:0.140 3:0.039 4:0.027 5:0.022 6:0.019 8:0.015 10:0.012 12:0.009 15:0.007 20:0.006 25:0.004 30:0.004 40:0.004 50:0.003 60:0.002
+  brain+text4: 5.7s  val r2: 0:1.000 1:0.452 2:0.452 3:1.000 4:0.452 5:0.453 6:1.000 8:0.118 10:0.029 12:0.021 15:0.015 20:0.010 25:0.007 30:0.006 40:0.006 50:0.005 60:0.004
+  brainshift+text4: 5.7s  val r2: 0:1.000 1:0.451 2:0.452 3:1.000 4:0.452 5:0.453 6:1.000 8:0.118 10:0.028 12:0.021 15:0.015 20:0.009 25:0.007 30:0.006 40:0.006 50:0.005 60:0.004
+  brain+text8: 7.4s  val r2: 0:1.000 1:0.387 2:0.389 3:1.000 4:0.389 5:0.391 6:1.000 8:0.390 10:0.389 12:1.000 15:1.000 20:0.089 25:0.018 30:0.012 40:0.008 50:0.007 60:0.006
+  brainshift+text8: 7.3s  val r2: 0:1.000 1:0.387 2:0.388 3:1.000 4:0.388 5:0.391 6:1.000 8:0.390 10:0.389 12:1.000 15:1.000 20:0.089 25:0.018 30:0.012 40:0.008 50:0.007 60:0.006
+ fold 1 total 48s; cumulative timing {"load": 5, "voxsel+pca": 32, "features": 18, "ridge": 76}
+ fold 2: loaded voxel-sel/PCA cache
+ fold 2: brain features ready 2s
+  text2: 0.1s  val r2: 0:1.000 1:0.397 2:0.146 3:0.040 4:0.029 5:0.023 6:0.019 8:0.016 10:0.012 12:0.010 15:0.007 20:0.007 25:0.005 30:0.004 40:0.003 50:0.003 60:0.003
+  text4: 0.2s  val r2: 0:1.000 1:0.460 2:0.460 3:1.000 4:0.461 5:0.461 6:1.000 8:0.122 10:0.030 12:0.021 15:0.016 20:0.011 25:0.008 30:0.007 40:0.006 50:0.005 60:0.004
+  text8: 0.4s  val r2: 0:1.000 1:0.396 2:0.396 3:1.000 4:0.397 5:0.398 6:1.000 8:0.399 10:0.399 12:1.000 15:1.000 20:0.092 25:0.019 30:0.014 40:0.010 50:0.007 60:0.006
+  brain: 1.1s  val r2: 0:0.022 1:0.015 2:0.007 3:0.003 4:0.001 5:0.000 6:0.000 8:0.000 10:0.000 12:0.000 15:0.000 20:0.000 25:0.000 30:0.000 40:0.000 50:-0.000 60:0.000
+  brain+text2: 5.1s  val r2: 0:1.000 1:0.398 2:0.148 3:0.041 4:0.029 5:0.023 6:0.019 8:0.016 10:0.013 12:0.010 15:0.007 20:0.007 25:0.005 30:0.005 40:0.004 50:0.003 60:0.003
+  brainshift+text2: 4.9s  val r2: 0:1.000 1:0.396 2:0.146 3:0.040 4:0.028 5:0.023 6:0.019 8:0.016 10:0.012 12:0.010 15:0.007 20:0.007 25:0.005 30:0.005 40:0.004 50:0.003 60:0.003
+  brain+text4: 6.4s  val r2: 0:1.000 1:0.460 2:0.461 3:1.000 4:0.461 5:0.461 6:1.000 8:0.122 10:0.030 12:0.022 15:0.016 20:0.011 25:0.009 30:0.007 40:0.006 50:0.005 60:0.004
+  brainshift+text4: 5.8s  val r2: 0:1.000 1:0.460 2:0.460 3:1.000 4:0.460 5:0.461 6:1.000 8:0.122 10:0.030 12:0.022 15:0.016 20:0.011 25:0.008 30:0.007 40:0.006 50:0.005 60:0.004
+  brain+text8: 7.2s  val r2: 0:1.000 1:0.397 2:0.397 3:1.000 4:0.398 5:0.399 6:1.000 8:0.399 10:0.399 12:1.000 15:1.000 20:0.095 25:0.020 30:0.014 40:0.010 50:0.007 60:0.007
+  brainshift+text8: 8.1s  val r2: 0:1.000 1:0.397 2:0.397 3:1.000 4:0.398 5:0.399 6:1.000 8:0.399 10:0.399 12:1.000 15:1.000 20:0.095 25:0.020 30:0.014 40:0.010 50:0.007 60:0.007
+ fold 2 total 49s; cumulative timing {"load": 5, "voxsel+pca": 34, "features": 26, "ridge": 115}
+ fold 3: loaded voxel-sel/PCA cache
+ fold 3: brain features ready 1s
+  text2: 0.1s  val r2: 0:1.000 1:0.391 2:0.144 3:0.040 4:0.027 5:0.022 6:0.018 8:0.013 10:0.010 12:0.008 15:0.006 20:0.004 25:0.003 30:0.003 40:0.003 50:0.001 60:0.002
+  text4: 0.2s  val r2: 0:1.000 1:0.453 2:0.453 3:1.000 4:0.453 5:0.453 6:1.000 8:0.120 10:0.027 12:0.019 15:0.013 20:0.008 25:0.006 30:0.005 40:0.005 50:0.003 60:0.002
+  text8: 0.4s  val r2: 0:1.000 1:0.391 2:0.390 3:1.000 4:0.391 5:0.390 6:1.000 8:0.391 10:0.390 12:1.000 15:1.000 20:0.088 25:0.015 30:0.011 40:0.007 50:0.005 60:0.004
+  brain: 1.0s  val r2: 0:0.021 1:0.013 2:0.006 3:0.002 4:0.001 5:0.000 6:0.000 8:0.000 10:0.000 12:0.000 15:0.000 20:0.000 25:0.000 30:0.000 40:0.000 50:-0.000 60:-0.000
+  brain+text2: 5.1s  val r2: 0:1.000 1:0.391 2:0.145 3:0.041 4:0.027 5:0.022 6:0.018 8:0.014 10:0.010 12:0.008 15:0.006 20:0.005 25:0.003 30:0.003 40:0.003 50:0.001 60:0.002
+  brainshift+text2: 4.9s  val r2: 0:1.000 1:0.391 2:0.144 3:0.040 4:0.027 5:0.022 6:0.018 8:0.014 10:0.010 12:0.008 15:0.006 20:0.005 25:0.003 30:0.003 40:0.003 50:0.001 60:0.002
+  brain+text4: 8.0s  val r2: 0:1.000 1:0.453 2:0.453 3:1.000 4:0.453 5:0.453 6:1.000 8:0.120 10:0.028 12:0.019 15:0.013 20:0.008 25:0.006 30:0.005 40:0.005 50:0.003 60:0.002
+  brainshift+text4: 7.2s  val r2: 0:1.000 1:0.453 2:0.453 3:1.000 4:0.453 5:0.453 6:1.000 8:0.120 10:0.027 12:0.019 15:0.013 20:0.008 25:0.006 30:0.005 40:0.005 50:0.003 60:0.002
+  brain+text8: 10.2s  val r2: 0:1.000 1:0.392 2:0.390 3:1.000 4:0.391 5:0.390 6:1.000 8:0.392 10:0.391 12:1.000 15:1.000 20:0.090 25:0.016 30:0.011 40:0.007 50:0.005 60:0.004
+  brainshift+text8: 9.9s  val r2: 0:1.000 1:0.391 2:0.390 3:1.000 4:0.391 5:0.390 6:1.000 8:0.392 10:0.390 12:1.000 15:1.000 20:0.090 25:0.016 30:0.011 40:0.007 50:0.005 60:0.004
+ fold 3 total 57s; cumulative timing {"load": 5, "voxsel+pca": 36, "features": 33, "ridge": 162}
+ fold 4: loaded voxel-sel/PCA cache
+ fold 4: brain features ready 57s
+  text2: 0.1s  val r2: 0:1.000 1:0.409 2:0.153 3:0.045 4:0.032 5:0.026 6:0.022 8:0.017 10:0.013 12:0.011 15:0.010 20:0.008 25:0.006 30:0.006 40:0.005 50:0.005 60:0.005
+  text4: 0.2s  val r2: 0:1.000 1:0.470 2:0.471 3:1.000 4:0.470 5:0.470 6:1.000 8:0.124 10:0.031 12:0.023 15:0.017 20:0.012 25:0.010 30:0.008 40:0.008 50:0.007 60:0.007
+  text8: 0.4s  val r2: 0:1.000 1:0.398 2:0.400 3:1.000 4:0.399 5:0.399 6:1.000 8:0.399 10:0.398 12:1.000 15:1.000 20:0.094 25:0.021 30:0.016 40:0.012 50:0.010 60:0.010
+  brain: 1.1s  val r2: 0:0.017 1:0.010 2:0.004 3:0.001 4:0.000 5:0.000 6:0.000 8:0.000 10:0.000 12:0.000 15:0.000 20:0.000 25:-0.000 30:0.000 40:0.000 50:-0.000 60:-0.000
+  brain+text2: 5.2s  val r2: 0:1.000 1:0.409 2:0.154 3:0.046 4:0.032 5:0.026 6:0.022 8:0.017 10:0.014 12:0.012 15:0.009 20:0.008 25:0.006 30:0.006 40:0.005 50:0.005 60:0.005
+  brainshift+text2: 5.0s  val r2: 0:1.000 1:0.408 2:0.154 3:0.045 4:0.032 5:0.026 6:0.022 8:0.017 10:0.013 12:0.011 15:0.009 20:0.008 25:0.006 30:0.006 40:0.005 50:0.005 60:0.005
+  brain+text4: 5.8s  val r2: 0:1.000 1:0.470 2:0.471 3:1.000 4:0.469 5:0.470 6:1.000 8:0.125 10:0.032 12:0.024 15:0.017 20:0.013 25:0.010 30:0.009 40:0.008 50:0.007 60:0.007
+  brainshift+text4: 5.7s  val r2: 0:1.000 1:0.470 2:0.470 3:1.000 4:0.469 5:0.470 6:1.000 8:0.125 10:0.031 12:0.024 15:0.017 20:0.012 25:0.010 30:0.009 40:0.008 50:0.007 60:0.007
+  brain+text8: 8.2s  val r2: 0:1.000 1:0.398 2:0.400 3:1.000 4:0.399 5:0.399 6:1.000 8:0.399 10:0.398 12:1.000 15:1.000 20:0.095 25:0.022 30:0.016 40:0.012 50:0.010 60:0.009
+  brainshift+text8: 8.1s  val r2: 0:1.000 1:0.398 2:0.400 3:1.000 4:0.399 5:0.399 6:1.000 8:0.399 10:0.398 12:1.000 15:1.000 20:0.095 25:0.022 30:0.016 40:0.012 50:0.010 60:0.009
+ fold 4 total 165s; cumulative timing {"load": 5, "voxsel+pca": 93, "features": 42, "ridge": 202}
+done 405 {"load": 5, "voxsel+pca": 93, "features": 42, "ridge": 202}

@@ -1,0 +1,21 @@
+ sim evoked_sg_noise: generator alpha=1000, mean held-out voxel r=0.057
+UTS03: 84 stories, target qa, brain raw, seed 0, 36 target configs, device cuda:4
+ fold 0: loaded brain cache UTS03_nf5_f0_vox10000_npc1024_simevoked_sg_noise.npz
+ fold 0 total 208s; timing {"load": 222, "brain": 50, "features": 18, "ridge": 127}
+ fold 1: loaded brain cache UTS03_nf5_f1_vox10000_npc1024_simevoked_sg_noise.npz
+ fold 1 total 206s; timing {"load": 222, "brain": 91, "features": 36, "ridge": 265}
+ fold 2: loaded brain cache UTS03_nf5_f2_vox10000_npc1024_simevoked_sg_noise.npz
+[W1217 16:03:49.357368223 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9109504, total: 85017493504).
+[W1217 16:03:54.342325895 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 13303808, total: 85017493504).
+[W1217 16:04:03.767983514 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9109504, total: 85017493504).
+[W1217 16:04:09.375038120 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9109504, total: 85017493504).
+ fold 2 total 397s; timing {"load": 222, "brain": 171, "features": 63, "ridge": 433}
+ fold 3: loaded brain cache UTS03_nf5_f3_vox10000_npc1024_simevoked_sg_noise.npz
+ fold 3 total 241s; timing {"load": 222, "brain": 253, "features": 92, "ridge": 518}
+ fold 4: loaded brain cache UTS03_nf5_f4_vox10000_npc1024_simevoked_sg_noise.npz
+[W1217 16:13:27.580019192 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9109504, total: 85017493504).
+[W1217 16:13:28.467583772 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 13303808, total: 85017493504).
+[W1217 16:13:34.551500362 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 13303808, total: 85017493504).
+[W1217 16:13:38.750730862 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9109504, total: 85017493504).
+ fold 4 total 330s; timing {"load": 222, "brain": 354, "features": 116, "ridge": 661}
+done 1607 {"load": 222, "brain": 354, "features": 116, "ridge": 661}

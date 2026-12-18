@@ -1,0 +1,13 @@
+ sim evoked_sg121_noise: generator alpha=1000, mean held-out voxel r=0.057
+UTS03: 84 stories, target qa, brain raw, seed 0, 36 target configs, device cuda:0
+ fold 0: loaded brain cache UTS03_nf5_f0_vox10000_npc1024_simevoked_sg121_noise.npz
+ fold 0 total 137s; timing {"load": 325, "brain": 2, "features": 12, "ridge": 121}
+ fold 1: loaded brain cache UTS03_nf5_f1_vox10000_npc1024_simevoked_sg121_noise.npz
+ fold 1 total 136s; timing {"load": 325, "brain": 4, "features": 24, "ridge": 241}
+ fold 2: loaded brain cache UTS03_nf5_f2_vox10000_npc1024_simevoked_sg121_noise.npz
+ fold 2 total 138s; timing {"load": 325, "brain": 7, "features": 36, "ridge": 363}
+ fold 3: loaded brain cache UTS03_nf5_f3_vox10000_npc1024_simevoked_sg121_noise.npz
+ fold 3 total 115s; timing {"load": 325, "brain": 9, "features": 48, "ridge": 462}
+ fold 4: loaded brain cache UTS03_nf5_f4_vox10000_npc1024_simevoked_sg121_noise.npz
+ fold 4 total 131s; timing {"load": 325, "brain": 11, "features": 59, "ridge": 577}
+done 983 {"load": 325, "brain": 11, "features": 59, "ridge": 577}

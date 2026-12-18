@@ -1,0 +1,27 @@
+UTS02: 82 stories, target qa, brain resid, seed 0, 4 target configs, device cuda:5
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'food', 'forgettingfear', 'itsabox', 'kiksuya', 'legacy', 'lifeanddeathontheoregontrail', 'lifereimagined', 'mayorofthefreaks', 'stagefright', 'sweetaspie', 'theshower', 'threemonths', 'waitingtogo']
+ fold 0: residual encoding alpha=100, val R2 of evoked part 0.013
+[W1217 19:40:07.248890928 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 5 while trying to map 20971520 bytes (free: 8716288, total: 85017493504).
+[W1217 19:40:18.249550004 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 5 while trying to map 20971520 bytes (free: 10813440, total: 85017493504).
+[W1217 19:40:19.972828414 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 5 while trying to map 20971520 bytes (free: 15007744, total: 85017493504).
+[W1217 19:40:19.001147369 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 5 while trying to map 20971520 bytes (free: 15007744, total: 85017493504).
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 318, in <module>
+    main()
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 274, in main
+    Lm, V = torch.linalg.eigh(gram(cfg, 'itr')); Lm = Lm.clamp(min=0)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.25 GiB. GPU 5 has a total capacity of 79.18 GiB of which 1.17 GiB is free. Including non-PyTorch memory, this process has 3.97 GiB memory in use. Process 2048566 has 74.03 GiB memory in use. Of the allocated memory 2.97 GiB is allocated by PyTorch, and 238.45 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.
+UTS02: 82 stories, target qa, brain resid, seed 0, 4 target configs, device cuda:5
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'food', 'forgettingfear', 'itsabox', 'kiksuya', 'legacy', 'lifeanddeathontheoregontrail', 'lifereimagined', 'mayorofthefreaks', 'stagefright', 'sweetaspie', 'theshower', 'threemonths', 'waitingtogo']
+ fold 0: loaded brain cache UTS02_feat16_vox10000_npc1024_respsg21_resid.npz
+ fold 0 total 244s; timing {"load": 41, "brain": 118, "features": 14, "ridge": 34}
+ fold 1: loaded brain cache UTS02_feat16_vox10000_npc1024_respsg21_resid.npz
+ fold 1 total 194s; timing {"load": 41, "brain": 204, "features": 26, "ridge": 63}
+ fold 2: loaded brain cache UTS02_feat16_vox10000_npc1024_respsg21_resid.npz
+ fold 2 total 176s; timing {"load": 41, "brain": 284, "features": 43, "ridge": 94}
+ fold 3: loaded brain cache UTS02_feat16_vox10000_npc1024_respsg21_resid.npz
+ fold 3 total 109s; timing {"load": 41, "brain": 315, "features": 52, "ridge": 119}
+ fold 4: loaded brain cache UTS02_feat16_vox10000_npc1024_respsg21_resid.npz
+ fold 4 total 41s; timing {"load": 41, "brain": 323, "features": 62, "ridge": 142}
+done 804 {"load": 41, "brain": 323, "features": 62, "ridge": 142}

@@ -1,0 +1,38 @@
+UTS03: 82 stories, target qa, brain raw, seed 0, 36 target configs, device cuda:4
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'food', 'forgettingfear', 'itsabox', 'kiksuya', 'legacy', 'lifeanddeathontheoregontrail', 'lifereimagined', 'mayorofthefreaks', 'stagefright', 'sweetaspie', 'theshower', 'threemonths', 'waitingtogo']
+ fold 0 total 307s; timing {"load": 29, "brain": 93, "features": 15, "ridge": 137}
+ fold 1: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin.npz
+[W1217 16:04:03.289881171 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 13303808, total: 85017493504).
+ fold 1 total 200s; timing {"load": 29, "brain": 109, "features": 34, "ridge": 291}
+ fold 2: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin.npz
+[W1217 16:07:46.072783726 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 7012352, total: 85017493504).
+[W1217 16:07:59.166095940 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 7012352, total: 85017493504).
+[W1217 16:08:02.714799451 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 7012352, total: 85017493504).
+[W1217 16:08:02.364285109 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 11206656, total: 85017493504).
+[W1217 16:08:03.913786263 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 11206656, total: 85017493504).
+[W1217 16:08:04.764584619 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 11206656, total: 85017493504).
+[W1217 16:08:05.630649622 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 11206656, total: 85017493504).
+[W1217 16:08:06.489648348 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 11206656, total: 85017493504).
+[W1217 16:08:06.392469263 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 11206656, total: 85017493504).
+[W1217 16:08:06.414559054 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 11206656, total: 85017493504).
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 296, in <module>
+    main()
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/03_long_decode.py", line 269, in main
+    Lm, V = torch.linalg.eigh(gram(cfg, 'train')); Lm = Lm.clamp(min=0)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.25 GiB. GPU 4 has a total capacity of 79.18 GiB of which 1.22 GiB is free. Process 817896 has 67.69 GiB memory in use. Process 1610296 has 5.87 GiB memory in use. Including non-PyTorch memory, this process has 4.38 GiB memory in use. Of the allocated memory 3.21 GiB is allocated by PyTorch, and 415.92 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be over-reserving VA (each segment reserves ~9/8 of device memory, times the number of streams); reduce it via PYTORCH_CUDA_ALLOC_CONF expandable_segments_reserve / expandable_segments_reserve_by_class.
+UTS03: 82 stories, target qa, brain raw, seed 0, 36 target configs, device cuda:4
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'food', 'forgettingfear', 'itsabox', 'kiksuya', 'legacy', 'lifeanddeathontheoregontrail', 'lifereimagined', 'mayorofthefreaks', 'stagefright', 'sweetaspie', 'theshower', 'threemonths', 'waitingtogo']
+ fold 0: done earlier
+ fold 1: done earlier
+ fold 2: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin.npz
+[W1217 16:13:41.794538706 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 9109504, total: 85017493504).
+[W1217 16:13:42.734531962 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 13303808, total: 85017493504).
+[W1217 16:13:43.642228910 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 4 while trying to map 20971520 bytes (free: 13303808, total: 85017493504).
+ fold 2 total 288s; timing {"load": 8, "brain": 57, "features": 18, "ridge": 132}
+ fold 3: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin.npz
+ fold 3 total 133s; timing {"load": 8, "brain": 63, "features": 32, "ridge": 241}
+ fold 4: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin.npz
+ fold 4 total 128s; timing {"load": 8, "brain": 69, "features": 46, "ridge": 345}
+done 558 {"load": 8, "brain": 69, "features": 46, "ridge": 345}

@@ -1,0 +1,13 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:  95%|█████████▌| 414/434 [00:00<00:00, 4138.65it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 4275.25it/s]
+beneaththemushroomcloud: 347 chunks, 24201 tok/s, 150 TFLOP/s
+cocoonoflove: 434 chunks, 24602 tok/s, 153 TFLOP/s
+gangstersandcookies: 261 chunks, 24845 tok/s, 154 TFLOP/s
+ifthishaircouldtalk: 254 chunks, 25081 tok/s, 156 TFLOP/s
+lifeanddeathontheoregontrail: 366 chunks, 25260 tok/s, 157 TFLOP/s
+naked: 427 chunks, 25449 tok/s, 158 TFLOP/s
+singlewomanseekingmanwich: 302 chunks, 25443 tok/s, 158 TFLOP/s
+thatthingonmyarm: 439 chunks, 25439 tok/s, 158 TFLOP/s
+thetiniestbouquet: 176 chunks, 25428 tok/s, 158 TFLOP/s
+waitingtogo: 354 chunks, 25422 tok/s, 158 TFLOP/s
+done 360 tokens 9152000

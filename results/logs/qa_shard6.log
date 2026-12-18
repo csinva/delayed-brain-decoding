@@ -1,0 +1,13 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:  74%|███████▍  | 321/434 [00:00<00:00, 3209.38it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 4054.18it/s]
+backsideofthestorm: 350 chunks, 24054 tok/s, 149 TFLOP/s
+cautioneating: 284 chunks, 24361 tok/s, 151 TFLOP/s
+forgettingfear: 242 chunks, 24586 tok/s, 152 TFLOP/s
+haveyoumethimyet: 501 chunks, 24848 tok/s, 154 TFLOP/s
+legacy: 405 chunks, 24875 tok/s, 154 TFLOP/s
+myfathershands: 175 chunks, 24901 tok/s, 154 TFLOP/s
+reachingoutbetweenthebars: 301 chunks, 24926 tok/s, 155 TFLOP/s
+sweetaspie: 162 chunks, 24915 tok/s, 154 TFLOP/s
+thepostmanalwayscalls: 459 chunks, 24965 tok/s, 155 TFLOP/s
+undertheinfluence: 309 chunks, 24993 tok/s, 155 TFLOP/s
+done 340 tokens 8504900

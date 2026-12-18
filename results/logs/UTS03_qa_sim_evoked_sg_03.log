@@ -1,0 +1,13 @@
+ sim evoked_sg: generator alpha=1000, mean held-out voxel r=0.057
+UTS03: 84 stories, target qa, brain raw, seed 0, 36 target configs, device cuda:5
+ fold 0: loaded brain cache UTS03_nf5_f0_vox10000_npc1024_simevoked_sg.npz
+ fold 0 total 122s; timing {"load": 192, "brain": 2, "features": 12, "ridge": 105}
+ fold 1: loaded brain cache UTS03_nf5_f1_vox10000_npc1024_simevoked_sg.npz
+ fold 1 total 215s; timing {"load": 192, "brain": 26, "features": 31, "ridge": 235}
+ fold 2: loaded brain cache UTS03_nf5_f2_vox10000_npc1024_simevoked_sg.npz
+ fold 2 total 197s; timing {"load": 192, "brain": 41, "features": 49, "ridge": 366}
+ fold 3: loaded brain cache UTS03_nf5_f3_vox10000_npc1024_simevoked_sg.npz
+ fold 3 total 396s; timing {"load": 192, "brain": 125, "features": 70, "ridge": 534}
+ fold 4: loaded brain cache UTS03_nf5_f4_vox10000_npc1024_simevoked_sg.npz
+ fold 4 total 234s; timing {"load": 192, "brain": 213, "features": 94, "ridge": 606}
+done 1361 {"load": 192, "brain": 213, "features": 94, "ridge": 606}

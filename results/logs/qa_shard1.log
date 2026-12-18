@@ -1,0 +1,14 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:  95%|█████████▍| 411/434 [00:00<00:00, 4108.87it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 4271.74it/s]
+adventuresinsayingyes: 396 chunks, 24345 tok/s, 151 TFLOP/s
+birthofanation: 269 chunks, 24763 tok/s, 154 TFLOP/s
+comingofageondeathrow: 354 chunks, 25064 tok/s, 155 TFLOP/s
+goingthelibertyway: 399 chunks, 25252 tok/s, 157 TFLOP/s
+inamoment: 210 chunks, 25191 tok/s, 156 TFLOP/s
+lifereimagined: 332 chunks, 25221 tok/s, 156 TFLOP/s
+notontheusualtour: 250 chunks, 25245 tok/s, 157 TFLOP/s
+sloth: 442 chunks, 25264 tok/s, 157 TFLOP/s
+theadvancedbeginner: 323 chunks, 25277 tok/s, 157 TFLOP/s
+thetriangleshirtwaistconnection: 207 chunks, 25316 tok/s, 157 TFLOP/s
+whenmothersbullyback: 312 chunks, 25342 tok/s, 157 TFLOP/s
+done 374 tokens 9485070

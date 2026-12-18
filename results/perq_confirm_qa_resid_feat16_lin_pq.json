@@ -1,0 +1,222 @@
+{
+ "tag": "qa_resid_feat16_lin_pq",
+ "min_sec": 24,
+ "splits": [
+  {
+   "split": 0,
+   "selected": [
+    4
+   ],
+   "n_cells": 4.0,
+   "gain_heldout": 0.027130808080808082,
+   "p_heldout": 4.999750012499375e-05
+  },
+  {
+   "split": 1,
+   "selected": [],
+   "n_cells": NaN,
+   "gain_heldout": NaN,
+   "p_heldout": NaN
+  },
+  {
+   "split": 2,
+   "selected": [
+    4,
+    28,
+    29
+   ],
+   "n_cells": 11.0,
+   "gain_heldout": 0.014056198347107437,
+   "p_heldout": 0.0002999850007499625
+  },
+  {
+   "split": 3,
+   "selected": [],
+   "n_cells": NaN,
+   "gain_heldout": NaN,
+   "p_heldout": NaN
+  },
+  {
+   "split": 4,
+   "selected": [
+    3,
+    4,
+    9,
+    10,
+    28,
+    38
+   ],
+   "n_cells": 23.0,
+   "gain_heldout": 0.009977558190601669,
+   "p_heldout": 9.99950002499875e-05
+  },
+  {
+   "split": 5,
+   "selected": [
+    4,
+    28
+   ],
+   "n_cells": 5.0,
+   "gain_heldout": 0.030119797979797983,
+   "p_heldout": 4.999750012499375e-05
+  },
+  {
+   "split": 6,
+   "selected": [
+    4,
+    28
+   ],
+   "n_cells": 12.0,
+   "gain_heldout": 0.020798484848484847,
+   "p_heldout": 4.999750012499375e-05
+  },
+  {
+   "split": 7,
+   "selected": [],
+   "n_cells": NaN,
+   "gain_heldout": NaN,
+   "p_heldout": NaN
+  },
+  {
+   "split": 8,
+   "selected": [
+    3,
+    4,
+    20
+   ],
+   "n_cells": 4.0,
+   "gain_heldout": 0.015683333333333334,
+   "p_heldout": 0.000199990000499975
+  },
+  {
+   "split": 9,
+   "selected": [
+    4,
+    36
+   ],
+   "n_cells": 9.0,
+   "gain_heldout": 0.014586307519640851,
+   "p_heldout": 0.0008499575021248938
+  },
+  {
+   "split": 10,
+   "selected": [
+    4,
+    14,
+    23,
+    28,
+    37
+   ],
+   "n_cells": 17.0,
+   "gain_heldout": 0.013278431372549018,
+   "p_heldout": 0.00039998000099995
+  },
+  {
+   "split": 11,
+   "selected": [
+    3,
+    4,
+    10,
+    28,
+    33
+   ],
+   "n_cells": 17.0,
+   "gain_heldout": 0.011757991681521092,
+   "p_heldout": 4.999750012499375e-05
+  },
+  {
+   "split": 12,
+   "selected": [
+    4,
+    28
+   ],
+   "n_cells": 9.0,
+   "gain_heldout": 0.022013355780022444,
+   "p_heldout": 4.999750012499375e-05
+  },
+  {
+   "split": 13,
+   "selected": [
+    4,
+    28
+   ],
+   "n_cells": 4.0,
+   "gain_heldout": 0.022819191919191916,
+   "p_heldout": 4.999750012499375e-05
+  },
+  {
+   "split": 14,
+   "selected": [],
+   "n_cells": NaN,
+   "gain_heldout": NaN,
+   "p_heldout": NaN
+  },
+  {
+   "split": 15,
+   "selected": [
+    4,
+    28
+   ],
+   "n_cells": 6.0,
+   "gain_heldout": 0.025055387205387202,
+   "p_heldout": 4.999750012499375e-05
+  },
+  {
+   "split": 16,
+   "selected": [
+    4,
+    9,
+    28
+   ],
+   "n_cells": 5.0,
+   "gain_heldout": 0.020271313131313133,
+   "p_heldout": 4.999750012499375e-05
+  },
+  {
+   "split": 17,
+   "selected": [],
+   "n_cells": NaN,
+   "gain_heldout": NaN,
+   "p_heldout": NaN
+  },
+  {
+   "split": 18,
+   "selected": [
+    4,
+    14,
+    28
+   ],
+   "n_cells": 12.0,
+   "gain_heldout": 0.01596835016835017,
+   "p_heldout": 0.00014999250037498125
+  },
+  {
+   "split": 19,
+   "selected": [
+    4,
+    17,
+    28,
+    37
+   ],
+   "n_cells": 8.0,
+   "gain_heldout": 0.017877272727272728,
+   "p_heldout": 4.999750012499375e-05
+  }
+ ],
+ "select_freq": {
+  "Does the text describe a physical action or movement?": 0.75,
+  "Does the text describe something visual, such as colors or appearance?": 0.6,
+  "Does the text describe a conversation or include quoted speech?": 0.15,
+  "Does the text describe an emotion or feeling?": 0.1,
+  "Does the text express fear, anxiety, or danger?": 0.1,
+  "Does the text mention the body or a body part?": 0.1,
+  "Does the text describe a surprise or an unexpected event?": 0.1,
+  "Does the text describe a sound or something heard?": 0.05,
+  "Does the text describe a problem or a difficulty?": 0.05,
+  "Does the text describe nature, weather, or the outdoors?": 0.05,
+  "Does the text mention a group of people or a crowd?": 0.05,
+  "Does the text mention technology, phones, or computers?": 0.05,
+  "Does the text include a question?": 0.05,
+  "Does the text mention money, work, or a job?": 0.05
+ }
+}

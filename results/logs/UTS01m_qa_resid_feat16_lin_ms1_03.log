@@ -1,0 +1,17 @@
+UTS01m: 81 stories, target qa, brain resid, seed 0, 12 target configs, device cuda:6
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'firetestforlove', 'forgettingfear', 'itsabox', 'jugglingandjesus', 'legacy', 'life', 'lifeanddeathontheoregontrail', 'listo', 'souls', 'sweetaspie', 'thepostmanalwayscalls', 'undertheinfluence', 'waitingtogo']
+ fold 0: residual encoding alpha=100, val R2 of evoked part 0.020
+ fold 0 total 230s; timing {"load": 11, "brain": 88, "features": 14, "ridge": 96}
+ fold 1: loaded brain cache UTS01_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 1 total 270s; timing {"load": 11, "brain": 199, "features": 41, "ridge": 158}
+ fold 2: loaded brain cache UTS01_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 2 total 292s; timing {"load": 11, "brain": 303, "features": 58, "ridge": 253}
+ fold 3: loaded brain cache UTS01_feat16_vox10000_npc1024_resplin_multi_resid.npz
+ fold 3 total 340s; timing {"load": 11, "brain": 447, "features": 80, "ridge": 338}
+ fold 4: loaded brain cache UTS01_feat16_vox10000_npc1024_resplin_multi_resid.npz
+[W1217 19:11:13.940507774 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 6 while trying to map 20971520 bytes (free: 4849664, total: 85017493504).
+[W1217 19:11:15.414226569 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 6 while trying to map 20971520 bytes (free: 9043968, total: 85017493504).
+[W1217 19:11:18.712064680 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 6 while trying to map 20971520 bytes (free: 9043968, total: 85017493504).
+[W1217 19:11:20.561767809 CUDACachingAllocator.cpp:623] expandable_segments: memory mapping failed with OOM on device 6 while trying to map 20971520 bytes (free: 9043968, total: 85017493504).
+ fold 4 total 105s; timing {"load": 11, "brain": 456, "features": 90, "ridge": 424}
+done 1251 {"load": 11, "brain": 456, "features": 90, "ridge": 424}

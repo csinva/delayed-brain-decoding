@@ -1,0 +1,13 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:  67%|██████▋   | 289/434 [00:00<00:00, 2880.48it/s]Loading weights: 100%|██████████| 434/434 [00:00<00:00, 3989.47it/s]
+becomingindian: 393 chunks, 24530 tok/s, 152 TFLOP/s
+christmas1940: 248 chunks, 24637 tok/s, 153 TFLOP/s
+fromboyhoodtofatherhood: 353 chunks, 25213 tok/s, 156 TFLOP/s
+howtodraw: 359 chunks, 25317 tok/s, 157 TFLOP/s
+life: 435 chunks, 25289 tok/s, 157 TFLOP/s
+myfirstdaywiththeyankees: 363 chunks, 25487 tok/s, 158 TFLOP/s
+shoppinginchina: 342 chunks, 25455 tok/s, 158 TFLOP/s
+swimmingwithastronauts: 390 chunks, 25474 tok/s, 158 TFLOP/s
+theshower: 397 chunks, 25436 tok/s, 158 TFLOP/s
+vixenandtheussr: 396 chunks, 25473 tok/s, 158 TFLOP/s
+done 394 tokens 10040380

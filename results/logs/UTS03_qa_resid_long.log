@@ -1,0 +1,12 @@
+UTS03: 84 stories, target qa, brain resid, seed 0, 36 target configs, device cuda:6
+ fold 0: loaded brain cache UTS03_nf5_f0_vox10000_npc1024_resid.npz
+ fold 0 total 153s; timing {"load": 6, "brain": 10, "features": 14, "ridge": 127}
+ fold 1: residual encoding alpha=100, val R2 of evoked part 0.052
+ fold 1 total 170s; timing {"load": 6, "brain": 42, "features": 27, "ridge": 252}
+ fold 2: residual encoding alpha=316, val R2 of evoked part 0.029
+ fold 2 total 170s; timing {"load": 6, "brain": 73, "features": 39, "ridge": 376}
+ fold 3: residual encoding alpha=100, val R2 of evoked part 0.038
+ fold 3 total 158s; timing {"load": 6, "brain": 102, "features": 53, "ridge": 489}
+ fold 4: residual encoding alpha=100, val R2 of evoked part 0.045
+ fold 4 total 85s; timing {"load": 6, "brain": 135, "features": 66, "ridge": 525}
+done 743 {"load": 6, "brain": 135, "features": 66, "ridge": 525}

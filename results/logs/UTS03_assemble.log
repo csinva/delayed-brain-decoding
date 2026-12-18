@@ -1,0 +1,3 @@
+no reprocessed run (failed): []
+excluded (no match with the release): ['fromboyhoodtofatherhood', 'wheretheressmoke']
+validation (sg121 re-created release vs .hf5, per-voxel r over time): median over stories 0.953, min 0.342

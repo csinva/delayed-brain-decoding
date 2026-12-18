@@ -1,0 +1,14 @@
+UTS01: 81 stories, target qa, brain resid, seed 0, 12 target configs, device cuda:4
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'firetestforlove', 'forgettingfear', 'itsabox', 'jugglingandjesus', 'legacy', 'life', 'lifeanddeathontheoregontrail', 'listo', 'souls', 'sweetaspie', 'thepostmanalwayscalls', 'undertheinfluence', 'waitingtogo']
+ fold 0: past-content voxel scores, best mean r 0.0025
+ fold 0: residual encoding alpha=316, val R2 of evoked part 0.002
+ fold 0 total 61s; timing {"load": 5, "brain": 43, "features": 6, "ridge": 12}
+ fold 1: loaded brain cache UTS01_feat16_vox10000_npc256_resplin_vspast_resid.npz
+ fold 1 total 103s; timing {"load": 5, "brain": 81, "features": 11, "ridge": 19}
+ fold 2: loaded brain cache UTS01_feat16_vox10000_npc256_resplin_vspast_resid.npz
+ fold 2 total 64s; timing {"load": 5, "brain": 111, "features": 18, "ridge": 27}
+ fold 3: loaded brain cache UTS01_feat16_vox10000_npc256_resplin_vspast_resid.npz
+ fold 3 total 105s; timing {"load": 5, "brain": 151, "features": 24, "ridge": 34}
+ fold 4: loaded brain cache UTS01_feat16_vox10000_npc256_resplin_vspast_resid.npz
+ fold 4 total 20s; timing {"load": 5, "brain": 158, "features": 29, "ridge": 42}
+done 360 {"load": 5, "brain": 158, "features": 29, "ridge": 42}

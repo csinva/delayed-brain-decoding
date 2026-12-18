@@ -1,0 +1,7 @@
+UTS02: 84 stories, target qa, brain raw, seed 1, 36 target configs, device cuda:2
+ fold 0 total 154s; timing {"load": 5, "brain": 18, "features": 12, "ridge": 123}
+ fold 1 total 155s; timing {"load": 5, "brain": 35, "features": 24, "ridge": 246}
+ fold 2 total 130s; timing {"load": 5, "brain": 53, "features": 36, "ridge": 345}
+ fold 3 total 67s; timing {"load": 5, "brain": 68, "features": 50, "ridge": 380}
+ fold 4 total 65s; timing {"load": 5, "brain": 83, "features": 62, "ridge": 415}
+done 578 {"load": 5, "brain": 83, "features": 62, "ridge": 415}

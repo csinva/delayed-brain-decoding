@@ -1,0 +1,198 @@
+84 stories, 0 without a raw run: []
+('againstthewind', (190, 81126), 372.3335313796997)
+('golfclubbing', (221, 81126), 458.31345438957214)
+('adollshouse', (261, 81126), 616.4207220077515)
+('forgettingfear', (257, 81126), 619.1699981689453)
+('christmas1940', (263, 81126), 622.8000149726868)
+('gangstersandcookies', (276, 81126), 677.9109077453613)
+('birthofanation', (284, 81126), 712.9253478050232)
+('cautioneating', (299, 81126), 767.683854341507)
+('goldiethegoldfish', (337, 81126), 891.3657426834106)
+('afatherscover', (332, 81126), 894.8488230705261)
+('firetestforlove', (338, 81126), 910.2217800617218)
+('catfishingstrangerstofindmyself', (346, 81126), 916.4427018165588)
+('buck', (352, 81126), 950.0956201553345)
+('hangtime', (344, 81126), 951.632538318634)
+('gpsformylostidentity', (346, 81126), 961.0798964500427)
+('alternateithicatom', (363, 81126), 1007.6585729122162)
+('fromboyhoodtofatherhood', (368, 81126), 1023.2353262901306)
+('beneaththemushroomcloud', (362, 81126), 1025.1700541973114)
+('backsideofthestorm', (365, 81126), 1034.1612465381622)
+('comingofageondeathrow', (369, 81126), 1049.6948862075806)
+('avatar', (387, 81126), 1095.7957973480225)
+('eyespy', (399, 81126), 1147.6445186138153)
+('food', (390, 81126), 1162.8628268241882)
+('becomingindian', (408, 81126), 1186.0154848098755)
+('adventuresinsayingyes', (411, 81126), 1190.024344444275)
+('goingthelibertyway', (414, 81126), 1215.800952911377)
+('bluehope', (429, 81126), 1285.7135565280914)
+('cocoonoflove', (449, 81126), 1361.5337250232697)
+('inamoment', (225, 81126), 793.724967956543)
+('exorcism', (487, 81126), 1424.483862400055)
+('jugglingandjesus', (213, 81126), 746.5697774887085)
+('ifthishaircouldtalk', (269, 81126), 914.6551010608673)
+('breakingupintheageofgoogle', (541, 81126), 1569.5031147003174)
+('myfathershands', (190, 81126), 559.6476209163666)
+('howtodraw', (374, 81126), 1199.1225049495697)
+('metsmagic', (248, 81126), 706.5277478694916)
+('itsabox', (375, 81126), 1102.039885520935)
+('notontheusualtour', (265, 81126), 687.3872258663177)
+('kiksuya', (352, 81126), 1029.3063826560974)
+('leavingbaghdad', (347, 81126), 1001.0403256416321)
+('penpal', (275, 81126), 646.7192099094391)
+('lifereimagined', (347, 81126), 918.1746301651001)
+('haveyoumethimyet', (516, 81126), 1518.5954158306122)
+('lifeanddeathontheoregontrail', (381, 81126), 1004.6088943481445)
+('reachingoutbetweenthebars', (316, 81126), 743.3909966945648)
+('sweetaspie', (177, 81126), 368.4969620704651)
+('listo', (380, 81126), 1007.899745464325)
+('singlewomanseekingmanwich', (317, 81126), 690.220300912857)
+('myfirstdaywiththeyankees', (378, 81126), 959.4959845542908)
+('legacy', (420, 81126), 1101.9591588974)
+('mybackseatviewofagreatromance', (404, 81126), 1003.8933293819427)
+('shoppinginchina', (357, 81126), 809.7427320480347)
+('life', (450, 81126), 1167.2953176498413)
+('stagefright', (313, 81126), 665.4280014038086)
+('onlyonewaytofindout', (402, 81126), 942.1768143177032)
+('odetostepfather', (424, 81126), 1011.5957391262054)
+('naked', (442, 81126), 1079.4907217025757)
+('mayorofthefreaks', (495, 81126), 1220.7480127811432)
+('souls', (375, 81126), 786.935825586319)
+('superheroesjustforeachother', (345, 81126), 700.2489066123962)
+('quietfire', (475, 81126), 1056.4731273651123)
+('theinterview', (241, 81126), 493.0161428451538)
+('thetiniestbouquet', (191, 81126), 387.2822802066803)
+('sloth', (457, 81126), 937.7851843833923)
+('thetriangleshirtwaistconnection', (222, 81126), 426.0311121940613)
+('theadvancedbeginner', (338, 81126), 675.6320044994354)
+('swimmingwithastronauts', (405, 81126), 793.8479812145233)
+('theclosetthatateeverything', (334, 81126), 668.3429279327393)
+('thefreedomridersandme', (354, 81126), 691.7300417423248)
+('stumblinginthedark', (509, 81126), 1020.1928856372833)
+('wildwomenanddancingqueens', (209, 81126), 376.04022240638733)
+Exception Object caught: 
+
+itk::ExceptionObject (0x561668a0ea00)
+Location: "unknown" 
+File: /project/itksource/Modules/Filtering/ImageStatistics/include/itkImageMomentsCalculator.hxx
+Line: 123
+Description: ITK ERROR: ImageMomentsCalculator(0x56166823c5b0): Compute(): Total Mass of the image was zero. Aborting here to prevent division by zero later on.
+
+
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/data/chandan.singh/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/05_reprocess_raw.py", line 58, in process
+    mc = ants.registration(fixed=tmpl, moving=v, type_of_transform='Rigid')  # volume -> run template
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/chandan.singh/misc/delayed-brain-decoding/.venv/lib/python3.11/site-packages/ants/registration/registration.py", line 1050, in registration
+    raise RuntimeError(f"Registration failed with error code {reg_exit}")
+RuntimeError: Registration failed with error code 1
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/chandan.singh/misc/delayed-brain-decoding/src/05_reprocess_raw.py", line 112, in <module>
+    todo = [(a.subj, s, runs[s][0]) for s in stories if s in runs and (not a.only or s == a.only)]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/chandan.singh/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/multiprocessing/pool.py", line 873, in next
+    raise value
+RuntimeError: Registration failed with error code 1
+84 stories, 0 without a raw run: []
+('catfishingstrangerstofindmyself', 'exists', 0)
+('backsideofthestorm', 'exists', 0)
+('buck', 'exists', 0)
+('christmas1940', 'exists', 0)
+('cocoonoflove', 'exists', 0)
+('forgettingfear', 'exists', 0)
+('cautioneating', 'exists', 0)
+('food', 'exists', 0)
+('firetestforlove', 'exists', 0)
+('gangstersandcookies', 'exists', 0)
+('fromboyhoodtofatherhood', 'exists', 0)
+('goingthelibertyway', 'exists', 0)
+('golfclubbing', 'exists', 0)
+('goldiethegoldfish', 'exists', 0)
+('hangtime', 'exists', 0)
+('ifthishaircouldtalk', 'exists', 0)
+('howtodraw', 'exists', 0)
+('alternateithicatom', 'exists', 0)
+('inamoment', 'exists', 0)
+('haveyoumethimyet', 'exists', 0)
+('itsabox', 'exists', 0)
+('jugglingandjesus', 'exists', 0)
+('gpsformylostidentity', 'exists', 0)
+('kiksuya', 'exists', 0)
+('life', 'exists', 0)
+('legacy', 'exists', 0)
+('lifeanddeathontheoregontrail', 'exists', 0)
+('lifereimagined', 'exists', 0)
+('eyespy', 'exists', 0)
+('mybackseatviewofagreatromance', 'exists', 0)
+('listo', 'exists', 0)
+('metsmagic', 'exists', 0)
+('mayorofthefreaks', 'exists', 0)
+('myfathershands', 'exists', 0)
+('leavingbaghdad', 'exists', 0)
+('avatar', 'exists', 0)
+('myfirstdaywiththeyankees', 'exists', 0)
+('notontheusualtour', 'exists', 0)
+('onlyonewaytofindout', 'exists', 0)
+('shoppinginchina', 'exists', 0)
+('quietfire', 'exists', 0)
+('naked', 'exists', 0)
+('souls', 'exists', 0)
+('birthofanation', 'exists', 0)
+('singlewomanseekingmanwich', 'exists', 0)
+('penpal', 'exists', 0)
+('sloth', 'exists', 0)
+('odetostepfather', 'exists', 0)
+('stagefright', 'exists', 0)
+('reachingoutbetweenthebars', 'exists', 0)
+('sweetaspie', 'exists', 0)
+('stumblinginthedark', 'exists', 0)
+('theclosetthatateeverything', 'exists', 0)
+('theinterview', 'exists', 0)
+('thefreedomridersandme', 'exists', 0)
+('swimmingwithastronauts', 'exists', 0)
+('superheroesjustforeachother', 'exists', 0)
+('theadvancedbeginner', 'exists', 0)
+('thetiniestbouquet', 'exists', 0)
+('thetriangleshirtwaistconnection', 'exists', 0)
+('becomingindian', 'exists', 0)
+('adollshouse', 'exists', 0)
+('breakingupintheageofgoogle', 'exists', 0)
+('bluehope', 'exists', 0)
+('exorcism', 'exists', 0)
+('wildwomenanddancingqueens', 'exists', 0)
+('afatherscover', 'exists', 0)
+('againstthewind', 'exists', 0)
+('adventuresinsayingyes', 'exists', 0)
+('comingofageondeathrow', 'exists', 0)
+('beneaththemushroomcloud', 'exists', 0)
+Exception Object caught: 
+
+itk::ExceptionObject (0x555f1d46afb0)
+Location: "unknown" 
+File: /project/itksource/Modules/Filtering/ImageStatistics/include/itkImageMomentsCalculator.hxx
+Line: 123
+Description: ITK ERROR: ImageMomentsCalculator(0x555f1e520110): Compute(): Total Mass of the image was zero. Aborting here to prevent division by zero later on.
+
+
+('treasureisland', 'FAILED: Registration failed with error code 1', 0)
+('wheretheressmoke', (311, 81126), 534.0823376178741)
+('undertheinfluence', (324, 81126), 554.3085525035858)
+('whenmothersbullyback', (327, 81126), 558.464106798172)
+('tildeath', (343, 81126), 584.5827927589417)
+('waitingtogo', (369, 81126), 619.7230906486511)
+('threemonths', (373, 81126), 634.8738067150116)
+('theshower', (412, 81126), 683.3319654464722)
+('vixenandtheussr', (411, 81126), 687.4095132350922)
+('thecurse', (427, 81126), 702.6905102729797)
+('thumbsup', (434, 81126), 716.3607895374298)
+('thatthingonmyarm', (454, 81126), 752.5690114498138)
+('thepostmanalwayscalls', (474, 81126), 782.6075267791748)

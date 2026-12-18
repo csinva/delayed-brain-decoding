@@ -1,0 +1,13 @@
+UTS03: 82 stories, target qa, brain resid, seed 0, 6 target configs, device cuda:5
+ feature stories (held out from the analysis): ['catfishingstrangerstofindmyself', 'cautioneating', 'christmas1940', 'food', 'forgettingfear', 'itsabox', 'kiksuya', 'legacy', 'lifeanddeathontheoregontrail', 'lifereimagined', 'mayorofthefreaks', 'stagefright', 'sweetaspie', 'theshower', 'threemonths', 'waitingtogo']
+ fold 0: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin_resid.npz
+ fold 0 total 155s; timing {"load": 16, "brain": 76, "features": 10, "ridge": 28}
+ fold 1: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin_resid.npz
+ fold 1 total 71s; timing {"load": 16, "brain": 107, "features": 18, "ridge": 58}
+ fold 2: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin_resid.npz
+ fold 2 total 112s; timing {"load": 16, "brain": 146, "features": 27, "ridge": 83}
+ fold 3: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin_resid.npz
+ fold 3 total 46s; timing {"load": 16, "brain": 156, "features": 37, "ridge": 109}
+ fold 4: loaded brain cache UTS03_feat16_vox10000_npc1024_resplin_resid.npz
+ fold 4 total 42s; timing {"load": 16, "brain": 163, "features": 45, "ridge": 135}
+done 442 {"load": 16, "brain": 163, "features": 45, "ridge": 135}

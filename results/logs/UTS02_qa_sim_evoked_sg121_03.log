@@ -1,0 +1,8 @@
+ sim evoked_sg121: generator alpha=1000, mean held-out voxel r=0.055
+UTS02: 84 stories, target qa, brain raw, seed 0, 36 target configs, device cuda:5
+ fold 0 total 157s; timing {"load": 413, "brain": 23, "features": 15, "ridge": 117}
+ fold 1 total 159s; timing {"load": 413, "brain": 42, "features": 28, "ridge": 241}
+ fold 2 total 158s; timing {"load": 413, "brain": 61, "features": 40, "ridge": 366}
+ fold 3 total 110s; timing {"load": 413, "brain": 78, "features": 52, "ridge": 444}
+ fold 4 total 156s; timing {"load": 413, "brain": 95, "features": 65, "ridge": 569}
+done 1156 {"load": 413, "brain": 95, "features": 65, "ridge": 569}

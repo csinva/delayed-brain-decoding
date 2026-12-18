@@ -1,0 +1,422 @@
+[
+ {
+  "story": "adollshouse",
+  "median_r": 0.9594017727147295,
+  "frac_r_gt_0_8": 0.9513165055046255
+ },
+ {
+  "story": "adventuresinsayingyes",
+  "median_r": 0.964396774653559,
+  "frac_r_gt_0_8": 0.9634559839256561
+ },
+ {
+  "story": "afatherscover",
+  "median_r": 0.9549378921184527,
+  "frac_r_gt_0_8": 0.948564192724685
+ },
+ {
+  "story": "againstthewind",
+  "median_r": 0.9456829046066435,
+  "frac_r_gt_0_8": 0.9600234417514337
+ },
+ {
+  "story": "alternateithicatom",
+  "median_r": 0.9851485796005758,
+  "frac_r_gt_0_8": 0.9837896102808824
+ },
+ {
+  "story": "avatar",
+  "median_r": 0.9724896190769707,
+  "frac_r_gt_0_8": 0.9659466700154883
+ },
+ {
+  "story": "backsideofthestorm",
+  "median_r": 0.9464879640812032,
+  "frac_r_gt_0_8": 0.9493176775921972
+ },
+ {
+  "story": "becomingindian",
+  "median_r": 0.9544503364450911,
+  "frac_r_gt_0_8": 0.9554502072083386
+ },
+ {
+  "story": "beneaththemushroomcloud",
+  "median_r": 0.9452463884263955,
+  "frac_r_gt_0_8": 0.9482397756289506
+ },
+ {
+  "story": "birthofanation",
+  "median_r": 0.9599789424917641,
+  "frac_r_gt_0_8": 0.9498200008372054
+ },
+ {
+  "story": "bluehope",
+  "median_r": 0.9592993129614344,
+  "frac_r_gt_0_8": 0.9344363514588304
+ },
+ {
+  "story": "breakingupintheageofgoogle",
+  "median_r": 0.9514172856797343,
+  "frac_r_gt_0_8": 0.9259177864289003
+ },
+ {
+  "story": "buck",
+  "median_r": 0.953459013665577,
+  "frac_r_gt_0_8": 0.9557327640336557
+ },
+ {
+  "story": "catfishingstrangerstofindmyself",
+  "median_r": 0.9548190698695932,
+  "frac_r_gt_0_8": 0.9557222989660513
+ },
+ {
+  "story": "cautioneating",
+  "median_r": 0.9542022137713723,
+  "frac_r_gt_0_8": 0.9641466783875424
+ },
+ {
+  "story": "christmas1940",
+  "median_r": 0.9520855125750183,
+  "frac_r_gt_0_8": 0.9714408305077651
+ },
+ {
+  "story": "cocoonoflove",
+  "median_r": 0.9514432465809388,
+  "frac_r_gt_0_8": 0.9644815605508812
+ },
+ {
+  "story": "comingofageondeathrow",
+  "median_r": 0.9533827502493533,
+  "frac_r_gt_0_8": 0.9623257566243878
+ },
+ {
+  "story": "exorcism",
+  "median_r": 0.9523581163606727,
+  "frac_r_gt_0_8": 0.941102599522793
+ },
+ {
+  "story": "eyespy",
+  "median_r": 0.9685213407397535,
+  "frac_r_gt_0_8": 0.9598873958725773
+ },
+ {
+  "story": "firetestforlove",
+  "median_r": 0.9577366889573165,
+  "frac_r_gt_0_8": 0.959102515802252
+ },
+ {
+  "story": "food",
+  "median_r": 0.9530010288904817,
+  "frac_r_gt_0_8": 0.9528339403072544
+ },
+ {
+  "story": "forgettingfear",
+  "median_r": 0.9549276088224028,
+  "frac_r_gt_0_8": 0.9366549457909498
+ },
+ {
+  "story": "fromboyhoodtofatherhood",
+  "median_r": 0.42130189945747193,
+  "frac_r_gt_0_8": 0.0005441835154255096
+ },
+ {
+  "story": "gangstersandcookies",
+  "median_r": 0.936903230707959,
+  "frac_r_gt_0_8": 0.9174410816693875
+ },
+ {
+  "story": "goingthelibertyway",
+  "median_r": 0.9569214471724815,
+  "frac_r_gt_0_8": 0.9710745531416133
+ },
+ {
+  "story": "goldiethegoldfish",
+  "median_r": 0.9423372348828918,
+  "frac_r_gt_0_8": 0.9418037590522835
+ },
+ {
+  "story": "golfclubbing",
+  "median_r": 0.9410304173657447,
+  "frac_r_gt_0_8": 0.9277177780568463
+ },
+ {
+  "story": "gpsformylostidentity",
+  "median_r": 0.9554613229190123,
+  "frac_r_gt_0_8": 0.964010632508686
+ },
+ {
+  "story": "hangtime",
+  "median_r": 0.9591276396539548,
+  "frac_r_gt_0_8": 0.959688559588095
+ },
+ {
+  "story": "haveyoumethimyet",
+  "median_r": 0.9569497846190269,
+  "frac_r_gt_0_8": 0.9348235589601909
+ },
+ {
+  "story": "howtodraw",
+  "median_r": 0.9593558855063915,
+  "frac_r_gt_0_8": 0.946230482648918
+ },
+ {
+  "story": "ifthishaircouldtalk",
+  "median_r": 0.9490297796845488,
+  "frac_r_gt_0_8": 0.9584641466783875
+ },
+ {
+  "story": "inamoment",
+  "median_r": 0.9510148677794223,
+  "frac_r_gt_0_8": 0.9583594960023442
+ },
+ {
+  "story": "itsabox",
+  "median_r": 0.9690691281793964,
+  "frac_r_gt_0_8": 0.9647013269705722
+ },
+ {
+  "story": "jugglingandjesus",
+  "median_r": 0.9446409674156012,
+  "frac_r_gt_0_8": 0.9474758256938339
+ },
+ {
+  "story": "kiksuya",
+  "median_r": 0.9575777748853803,
+  "frac_r_gt_0_8": 0.9696303738122148
+ },
+ {
+  "story": "leavingbaghdad",
+  "median_r": 0.9436049374102766,
+  "frac_r_gt_0_8": 0.9450479300096278
+ },
+ {
+  "story": "legacy",
+  "median_r": 0.9768908967139135,
+  "frac_r_gt_0_8": 0.9854744861651806
+ },
+ {
+  "story": "life",
+  "median_r": 0.9612045189754969,
+  "frac_r_gt_0_8": 0.9572397337686801
+ },
+ {
+  "story": "lifeanddeathontheoregontrail",
+  "median_r": 0.9497859610690278,
+  "frac_r_gt_0_8": 0.9532839382142408
+ },
+ {
+  "story": "lifereimagined",
+  "median_r": 0.9434030881830182,
+  "frac_r_gt_0_8": 0.9395746996525598
+ },
+ {
+  "story": "listo",
+  "median_r": 0.9610516230245971,
+  "frac_r_gt_0_8": 0.9591234459374608
+ },
+ {
+  "story": "mayorofthefreaks",
+  "median_r": 0.9530475160766987,
+  "frac_r_gt_0_8": 0.955680438695634
+ },
+ {
+  "story": "metsmagic",
+  "median_r": 0.9507223888040979,
+  "frac_r_gt_0_8": 0.9542571895014442
+ },
+ {
+  "story": "mybackseatviewofagreatromance",
+  "median_r": 0.9517311607568265,
+  "frac_r_gt_0_8": 0.9426095692578174
+ },
+ {
+  "story": "myfathershands",
+  "median_r": 0.9447161966293554,
+  "frac_r_gt_0_8": 0.9500397672568964
+ },
+ {
+  "story": "myfirstdaywiththeyankees",
+  "median_r": 0.9602529218851388,
+  "frac_r_gt_0_8": 0.9591443760726694
+ },
+ {
+  "story": "naked",
+  "median_r": 0.9518597226834568,
+  "frac_r_gt_0_8": 0.9533048683494495
+ },
+ {
+  "story": "notontheusualtour",
+  "median_r": 0.9505304110685564,
+  "frac_r_gt_0_8": 0.9434886349365816
+ },
+ {
+  "story": "odetostepfather",
+  "median_r": 0.977321369901198,
+  "frac_r_gt_0_8": 0.9821989200050232
+ },
+ {
+  "story": "onlyonewaytofindout",
+  "median_r": 0.9405684361346425,
+  "frac_r_gt_0_8": 0.9338503076729876
+ },
+ {
+  "story": "penpal",
+  "median_r": 0.950974551656389,
+  "frac_r_gt_0_8": 0.9420653857423918
+ },
+ {
+  "story": "quietfire",
+  "median_r": 0.9445034819397744,
+  "frac_r_gt_0_8": 0.9543199799070702
+ },
+ {
+  "story": "reachingoutbetweenthebars",
+  "median_r": 0.9525233076902835,
+  "frac_r_gt_0_8": 0.9587780987065176
+ },
+ {
+  "story": "shoppinginchina",
+  "median_r": 0.9464787335836585,
+  "frac_r_gt_0_8": 0.9357968102473943
+ },
+ {
+  "story": "singlewomanseekingmanwich",
+  "median_r": 0.9544449541387923,
+  "frac_r_gt_0_8": 0.9574071748503495
+ },
+ {
+  "story": "sloth",
+  "median_r": 0.9507211120210317,
+  "frac_r_gt_0_8": 0.9521851061157856
+ },
+ {
+  "story": "souls",
+  "median_r": 0.9813918153271985,
+  "frac_r_gt_0_8": 0.9909372514546444
+ },
+ {
+  "story": "stagefright",
+  "median_r": 0.9478592891792625,
+  "frac_r_gt_0_8": 0.9499455816484574
+ },
+ {
+  "story": "stumblinginthedark",
+  "median_r": 0.9570605284631073,
+  "frac_r_gt_0_8": 0.9491293063753192
+ },
+ {
+  "story": "superheroesjustforeachother",
+  "median_r": 0.9625043230682311,
+  "frac_r_gt_0_8": 0.9732617522709197
+ },
+ {
+  "story": "sweetaspie",
+  "median_r": 0.9364948449351902,
+  "frac_r_gt_0_8": 0.9481455900205116
+ },
+ {
+  "story": "swimmingwithastronauts",
+  "median_r": 0.965690804719268,
+  "frac_r_gt_0_8": 0.9612687847963498
+ },
+ {
+  "story": "thatthingonmyarm",
+  "median_r": 0.9706937285496013,
+  "frac_r_gt_0_8": 0.9674327096153041
+ },
+ {
+  "story": "theadvancedbeginner",
+  "median_r": 0.9533474098456189,
+  "frac_r_gt_0_8": 0.9382561011344134
+ },
+ {
+  "story": "theclosetthatateeverything",
+  "median_r": 0.9616438555061806,
+  "frac_r_gt_0_8": 0.9557955544392817
+ },
+ {
+  "story": "thecurse",
+  "median_r": 0.9512627925765813,
+  "frac_r_gt_0_8": 0.9415421323621751
+ },
+ {
+  "story": "thefreedomridersandme",
+  "median_r": 0.9622986617570274,
+  "frac_r_gt_0_8": 0.9709489723303613
+ },
+ {
+  "story": "theinterview",
+  "median_r": 0.955417308039699,
+  "frac_r_gt_0_8": 0.9668257356942526
+ },
+ {
+  "story": "thepostmanalwayscalls",
+  "median_r": 0.9459111547840486,
+  "frac_r_gt_0_8": 0.9492548871865713
+ },
+ {
+  "story": "theshower",
+  "median_r": 0.9579305316092168,
+  "frac_r_gt_0_8": 0.9330549625350579
+ },
+ {
+  "story": "thetiniestbouquet",
+  "median_r": 0.9357714442433593,
+  "frac_r_gt_0_8": 0.9553664866675039
+ },
+ {
+  "story": "thetriangleshirtwaistconnection",
+  "median_r": 0.9543334926497727,
+  "frac_r_gt_0_8": 0.9573653145799322
+ },
+ {
+  "story": "threemonths",
+  "median_r": 0.9435495497052698,
+  "frac_r_gt_0_8": 0.9504688350286743
+ },
+ {
+  "story": "thumbsup",
+  "median_r": 0.9541423641506831,
+  "frac_r_gt_0_8": 0.955680438695634
+ },
+ {
+  "story": "tildeath",
+  "median_r": 0.9546532776427847,
+  "frac_r_gt_0_8": 0.9401502783707982
+ },
+ {
+  "story": "treasureisland",
+  "median_r": 0.9525885869794781,
+  "frac_r_gt_0_8": 0.9191259575536858
+ },
+ {
+  "story": "undertheinfluence",
+  "median_r": 0.9696005699521217,
+  "frac_r_gt_0_8": 0.9574699652559756
+ },
+ {
+  "story": "vixenandtheussr",
+  "median_r": 0.9502058525392872,
+  "frac_r_gt_0_8": 0.9543409100422788
+ },
+ {
+  "story": "waitingtogo",
+  "median_r": 0.9479320606154196,
+  "frac_r_gt_0_8": 0.9408409728326845
+ },
+ {
+  "story": "whenmothersbullyback",
+  "median_r": 0.9607768944151877,
+  "frac_r_gt_0_8": 0.9659152748126753
+ },
+ {
+  "story": "wheretheressmoke",
+  "median_r": 0.3424178908436203,
+  "frac_r_gt_0_8": 8.37205408346938e-05
+ },
+ {
+  "story": "wildwomenanddancingqueens",
+  "median_r": 0.9495805012811607,
+  "frac_r_gt_0_8": 0.9610804135794717
+ }
+]
